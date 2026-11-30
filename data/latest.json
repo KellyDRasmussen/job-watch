@@ -84,7 +84,7 @@
    "url": "https://jobs.arla.com/search/?q=&locationsearch=Denmark",
    "links": 198,
    "job_like": 39,
-   "kept": 2,
+   "kept": 1,
    "new": 0,
    "error": ""
   },
@@ -93,15 +93,15 @@
    "url": "https://jobs.grundfos.com/search/?q=&locationsearch=Denmark",
    "links": 270,
    "job_like": 30,
-   "kept": 1,
-   "new": 1,
+   "kept": 0,
+   "new": 0,
    "error": ""
   },
   {
    "employer": "Trustpilot",
    "url": "https://job-boards.greenhouse.io/trustpilot",
-   "links": 115,
-   "job_like": 35,
+   "links": 114,
+   "job_like": 34,
    "kept": 0,
    "new": 0,
    "error": ""
@@ -163,8 +163,8 @@
   {
    "employer": "Orsted",
    "url": "https://orsted.com/en/careers/vacancies-list",
-   "links": 194,
-   "job_like": 34,
+   "links": 195,
+   "job_like": 35,
    "kept": 2,
    "new": 0,
    "error": ""
@@ -172,10 +172,10 @@
   {
    "employer": "Novo Nordisk",
    "url": "https://careers.novonordisk.com/search/?q=&locationsearch=Denmark",
-   "links": 207,
-   "job_like": 140,
+   "links": 209,
+   "job_like": 142,
    "kept": 6,
-   "new": 1,
+   "new": 0,
    "error": ""
   },
   {
@@ -190,8 +190,8 @@
   {
    "employer": "Pleo",
    "url": "https://jobs.ashbyhq.com/pleo",
-   "links": 34,
-   "job_like": 29,
+   "links": 32,
+   "job_like": 27,
    "kept": 1,
    "new": 0,
    "error": ""
