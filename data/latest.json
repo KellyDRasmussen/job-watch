@@ -163,7 +163,7 @@
   {
    "employer": "Orsted",
    "url": "https://orsted.com/en/careers/vacancies-list",
-   "links": 195,
+   "links": 196,
    "job_like": 35,
    "kept": 2,
    "new": 0,
@@ -172,9 +172,9 @@
   {
    "employer": "Novo Nordisk",
    "url": "https://careers.novonordisk.com/search/?q=&locationsearch=Denmark",
-   "links": 209,
-   "job_like": 142,
-   "kept": 6,
+   "links": 215,
+   "job_like": 148,
+   "kept": 7,
    "new": 0,
    "error": ""
   },
@@ -190,8 +190,8 @@
   {
    "employer": "Pleo",
    "url": "https://jobs.ashbyhq.com/pleo",
-   "links": 32,
-   "job_like": 27,
+   "links": 31,
+   "job_like": 26,
    "kept": 1,
    "new": 0,
    "error": ""
