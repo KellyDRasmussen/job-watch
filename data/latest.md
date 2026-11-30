@@ -1,10 +1,9 @@
-# Job Watch 2026-11-27
+# Job Watch 2026-11-30
 
-New ads: 3
+New ads: 2
 
-- **ActionAid Denmark (MS)**: [Kommunikationspraktikant hos Global Contact](https://ms.recruiting.mindkey-app.com/da-DK/vacancy/26-11-2026)
-- **Orsted**: [Financial Analyst](https://orsted.com/en/careers/vacancies-list/2026/11/32896-financial-analyst)
-- **Novo Nordisk**: [Digital Conference Coordinator](https://careers.novonordisk.com/job/Hiller%C3%B8d-Digital-Conference-Coordinator-Capi/1461421733/)
+- **Grundfos**: [Project coordinator for Cybersecurity testing](https://jobs.grundfos.com/job/Project-coordinator-for-Cybersecurity-testing/78104-en_GB)
+- **Novo Nordisk**: [Senior Safety Data Analyst, 12-month maternity cover (possibility of extension)](https://careers.novonordisk.com/job/S%C3%B8borg-Senior-Safety-Data-Analyst%2C-12-month-maternity-cover-%28possibility-of-extension%29-Capi/1461489433/)
 
 ## Check these by hand (the script can't read them)
 

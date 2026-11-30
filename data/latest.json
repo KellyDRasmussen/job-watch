@@ -1,27 +1,20 @@
 {
- "run_date": "2026-11-27",
+ "run_date": "2026-11-30",
  "first_run": false,
  "new": [
   {
-   "employer": "ActionAid Denmark (MS)",
-   "area": "copenhagen",
-   "title": "Kommunikationspraktikant hos Global Contact",
-   "url": "https://ms.recruiting.mindkey-app.com/da-DK/vacancy/26-11-2026",
-   "context": "Kommunikationspraktikant hos Global Contact Vil du fortælle historier, der giver unge mod på at opleve verden som frivillig? Så er det måske dig, vi har brug for. Global Contact søger lige nu en kommunikationspraktikant, der kan formidle positive historier om frivilligt arbejde i udlandet gennem web"
-  },
-  {
-   "employer": "Orsted",
-   "area": "copenhagen",
-   "title": "Financial Analyst",
-   "url": "https://orsted.com/en/careers/vacancies-list/2026/11/32896-financial-analyst",
-   "context": "Financial Analyst Finance and controlling Permanent Denmark Gentofte 04.12.2026 23:59 CET"
+   "employer": "Grundfos",
+   "area": "aarhus",
+   "title": "Project coordinator for Cybersecurity testing",
+   "url": "https://jobs.grundfos.com/job/Project-coordinator-for-Cybersecurity-testing/78104-en_GB",
+   "context": "Project coordinator for Cybersecurity testing Bjerringbro, Midtjylland, Denmark Digital & IT Professional Level (some years of experience) Hybrid (office and home-working)"
   },
   {
    "employer": "Novo Nordisk",
    "area": "copenhagen",
-   "title": "Digital Conference Coordinator",
-   "url": "https://careers.novonordisk.com/job/Hiller%C3%B8d-Digital-Conference-Coordinator-Capi/1461421733/",
-   "context": "Digital Conference Coordinator Hillerød, Capital Region of Denmark, DK Business Support & Administration 27 Nov 2026"
+   "title": "Senior Safety Data Analyst, 12-month maternity cover (possibility of extension)",
+   "url": "https://careers.novonordisk.com/job/S%C3%B8borg-Senior-Safety-Data-Analyst%2C-12-month-maternity-cover-%28possibility-of-extension%29-Capi/1461489433/",
+   "context": "Senior Safety Data Analyst, 12-month maternity cover (possibility of extension) Søborg, Capital Region of Denmark, DK Reg Affairs & Safety Pharmacovigilance 27 Nov 2026"
   }
  ],
  "check_manually": [
@@ -82,7 +75,7 @@
    "url": "https://careers.vestas.com/search/?q=&locationsearch=Denmark",
    "links": 177,
    "job_like": 30,
-   "kept": 6,
+   "kept": 2,
    "new": 0,
    "error": ""
   },
@@ -91,7 +84,7 @@
    "url": "https://jobs.arla.com/search/?q=&locationsearch=Denmark",
    "links": 198,
    "job_like": 39,
-   "kept": 1,
+   "kept": 2,
    "new": 0,
    "error": ""
   },
@@ -100,8 +93,8 @@
    "url": "https://jobs.grundfos.com/search/?q=&locationsearch=Denmark",
    "links": 270,
    "job_like": 30,
-   "kept": 0,
-   "new": 0,
+   "kept": 1,
+   "new": 1,
    "error": ""
   },
   {
@@ -109,7 +102,7 @@
    "url": "https://job-boards.greenhouse.io/trustpilot",
    "links": 115,
    "job_like": 35,
-   "kept": 1,
+   "kept": 0,
    "new": 0,
    "error": ""
   },
@@ -125,8 +118,8 @@
   {
    "employer": "Aarhus University",
    "url": "https://international.au.dk/about/profile/vacant-positions",
-   "links": 365,
-   "job_like": 72,
+   "links": 359,
+   "job_like": 66,
    "kept": 4,
    "new": 0,
    "error": ""
@@ -170,26 +163,26 @@
   {
    "employer": "Orsted",
    "url": "https://orsted.com/en/careers/vacancies-list",
-   "links": 198,
-   "job_like": 37,
-   "kept": 5,
+   "links": 194,
+   "job_like": 34,
+   "kept": 2,
    "new": 0,
    "error": ""
   },
   {
    "employer": "Novo Nordisk",
    "url": "https://careers.novonordisk.com/search/?q=&locationsearch=Denmark",
-   "links": 239,
-   "job_like": 172,
-   "kept": 7,
+   "links": 207,
+   "job_like": 140,
+   "kept": 6,
    "new": 1,
    "error": ""
   },
   {
    "employer": "Too Good To Go",
    "url": "https://jobs.ashbyhq.com/toogoodtogo",
-   "links": 68,
-   "job_like": 63,
+   "links": 70,
+   "job_like": 65,
    "kept": 1,
    "new": 0,
    "error": ""
@@ -197,8 +190,8 @@
   {
    "employer": "Pleo",
    "url": "https://jobs.ashbyhq.com/pleo",
-   "links": 35,
-   "job_like": 30,
+   "links": 34,
+   "job_like": 29,
    "kept": 1,
    "new": 0,
    "error": ""
