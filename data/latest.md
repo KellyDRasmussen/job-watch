@@ -1,9 +1,9 @@
-# Job Watch 2026-11-30
+# Job Watch 2026-12-01
 
 New ads: 2
 
-- **Grundfos**: [Project coordinator for Cybersecurity testing](https://jobs.grundfos.com/job/Project-coordinator-for-Cybersecurity-testing/78104-en_GB)
-- **Novo Nordisk**: [Senior Safety Data Analyst, 12-month maternity cover (possibility of extension)](https://careers.novonordisk.com/job/S%C3%B8borg-Senior-Safety-Data-Analyst%2C-12-month-maternity-cover-%28possibility-of-extension%29-Capi/1461489433/)
+- **Trustpilot**: [Data Analyst - Trust](https://corporate.trustpilot.com/careers/job/8434138)
+- **Aarhus University**: [Deadline 18 Jan Aarhus C, Department of Economics and Business Economics Senioranalytiker til Center for Erhvervsøkonomisk Forskning og Analyse Expected start: 1 Mar 2027 Full-time position](https://international.au.dk/about/profile/vacant-positions/job/senioranalytiker-til-center-for-erhvervsoekonomisk-forskning-og-analyse-2)
 
 ## Check these by hand (the script can't read them)
 

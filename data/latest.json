@@ -1,20 +1,20 @@
 {
- "run_date": "2026-11-30",
+ "run_date": "2026-12-01",
  "first_run": false,
  "new": [
   {
-   "employer": "Grundfos",
+   "employer": "Trustpilot",
    "area": "aarhus",
-   "title": "Project coordinator for Cybersecurity testing",
-   "url": "https://jobs.grundfos.com/job/Project-coordinator-for-Cybersecurity-testing/78104-en_GB",
-   "context": "Project coordinator for Cybersecurity testing Bjerringbro, Midtjylland, Denmark Digital & IT Professional Level (some years of experience) Hybrid (office and home-working)"
+   "title": "Data Analyst - Trust",
+   "url": "https://corporate.trustpilot.com/careers/job/8434138",
+   "context": "Data Analyst - Trust Data Analytics Copenhagen"
   },
   {
-   "employer": "Novo Nordisk",
-   "area": "copenhagen",
-   "title": "Senior Safety Data Analyst, 12-month maternity cover (possibility of extension)",
-   "url": "https://careers.novonordisk.com/job/S%C3%B8borg-Senior-Safety-Data-Analyst%2C-12-month-maternity-cover-%28possibility-of-extension%29-Capi/1461489433/",
-   "context": "Senior Safety Data Analyst, 12-month maternity cover (possibility of extension) Søborg, Capital Region of Denmark, DK Reg Affairs & Safety Pharmacovigilance 27 Nov 2026"
+   "employer": "Aarhus University",
+   "area": "aarhus",
+   "title": "Deadline 18 Jan Aarhus C, Department of Economics and Business Economics Senioranalytiker til Center for Erhvervsøkonomisk Forskning og Analyse Expected start: 1 Mar 2027 Full-time position",
+   "url": "https://international.au.dk/about/profile/vacant-positions/job/senioranalytiker-til-center-for-erhvervsoekonomisk-forskning-og-analyse-2",
+   "context": "Deadline 18 Jan Aarhus C, Department of Economics and Business Economics Senioranalytiker til Center for Erhvervsøkonomisk Forskning og Analyse Expected start: 1 Mar 2027 Full-time position"
   }
  ],
  "check_manually": [
@@ -100,10 +100,10 @@
   {
    "employer": "Trustpilot",
    "url": "https://job-boards.greenhouse.io/trustpilot",
-   "links": 114,
-   "job_like": 34,
-   "kept": 0,
-   "new": 0,
+   "links": 124,
+   "job_like": 43,
+   "kept": 1,
+   "new": 1,
    "error": ""
   },
   {
@@ -118,10 +118,10 @@
   {
    "employer": "Aarhus University",
    "url": "https://international.au.dk/about/profile/vacant-positions",
-   "links": 359,
-   "job_like": 66,
-   "kept": 4,
-   "new": 0,
+   "links": 361,
+   "job_like": 68,
+   "kept": 5,
+   "new": 1,
    "error": ""
   },
   {
@@ -145,9 +145,9 @@
   {
    "employer": "European Environment Agency",
    "url": "https://jobs.eea.europa.eu/",
-   "links": 17,
-   "job_like": 2,
-   "kept": 2,
+   "links": 2,
+   "job_like": 0,
+   "kept": 0,
    "new": 0,
    "error": ""
   },
@@ -163,8 +163,8 @@
   {
    "employer": "Orsted",
    "url": "https://orsted.com/en/careers/vacancies-list",
-   "links": 196,
-   "job_like": 35,
+   "links": 192,
+   "job_like": 31,
    "kept": 2,
    "new": 0,
    "error": ""
@@ -172,8 +172,8 @@
   {
    "employer": "Novo Nordisk",
    "url": "https://careers.novonordisk.com/search/?q=&locationsearch=Denmark",
-   "links": 215,
-   "job_like": 148,
+   "links": 219,
+   "job_like": 152,
    "kept": 7,
    "new": 0,
    "error": ""
@@ -190,9 +190,9 @@
   {
    "employer": "Pleo",
    "url": "https://jobs.ashbyhq.com/pleo",
-   "links": 31,
-   "job_like": 26,
-   "kept": 1,
+   "links": 29,
+   "job_like": 24,
+   "kept": 2,
    "new": 0,
    "error": ""
   },
