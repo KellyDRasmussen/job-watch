@@ -118,9 +118,9 @@
   {
    "employer": "Aarhus University",
    "url": "https://international.au.dk/about/profile/vacant-positions",
-   "links": 361,
-   "job_like": 68,
-   "kept": 5,
+   "links": 360,
+   "job_like": 67,
+   "kept": 4,
    "new": 0,
    "error": ""
   },
@@ -172,8 +172,8 @@
   {
    "employer": "Novo Nordisk",
    "url": "https://careers.novonordisk.com/search/?q=&locationsearch=Denmark",
-   "links": 221,
-   "job_like": 154,
+   "links": 219,
+   "job_like": 152,
    "kept": 7,
    "new": 0,
    "error": ""
