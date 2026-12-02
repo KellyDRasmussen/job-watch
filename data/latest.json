@@ -1,22 +1,7 @@
 {
- "run_date": "2026-12-01",
+ "run_date": "2026-12-02",
  "first_run": false,
- "new": [
-  {
-   "employer": "Trustpilot",
-   "area": "aarhus",
-   "title": "Data Analyst - Trust",
-   "url": "https://corporate.trustpilot.com/careers/job/8434138",
-   "context": "Data Analyst - Trust Data Analytics Copenhagen"
-  },
-  {
-   "employer": "Aarhus University",
-   "area": "aarhus",
-   "title": "Deadline 18 Jan Aarhus C, Department of Economics and Business Economics Senioranalytiker til Center for Erhvervsøkonomisk Forskning og Analyse Expected start: 1 Mar 2027 Full-time position",
-   "url": "https://international.au.dk/about/profile/vacant-positions/job/senioranalytiker-til-center-for-erhvervsoekonomisk-forskning-og-analyse-2",
-   "context": "Deadline 18 Jan Aarhus C, Department of Economics and Business Economics Senioranalytiker til Center for Erhvervsøkonomisk Forskning og Analyse Expected start: 1 Mar 2027 Full-time position"
-  }
- ],
+ "new": [],
  "check_manually": [
   {
    "employer": "Kamstrup",
@@ -100,8 +85,8 @@
   {
    "employer": "Trustpilot",
    "url": "https://job-boards.greenhouse.io/trustpilot",
-   "links": 123,
-   "job_like": 42,
+   "links": 124,
+   "job_like": 43,
    "kept": 1,
    "new": 0,
    "error": ""
@@ -118,8 +103,8 @@
   {
    "employer": "Aarhus University",
    "url": "https://international.au.dk/about/profile/vacant-positions",
-   "links": 360,
-   "job_like": 67,
+   "links": 353,
+   "job_like": 60,
    "kept": 4,
    "new": 0,
    "error": ""
@@ -163,8 +148,8 @@
   {
    "employer": "Orsted",
    "url": "https://orsted.com/en/careers/vacancies-list",
-   "links": 192,
-   "job_like": 31,
+   "links": 191,
+   "job_like": 30,
    "kept": 2,
    "new": 0,
    "error": ""
@@ -172,17 +157,17 @@
   {
    "employer": "Novo Nordisk",
    "url": "https://careers.novonordisk.com/search/?q=&locationsearch=Denmark",
-   "links": 219,
-   "job_like": 152,
-   "kept": 7,
+   "links": 239,
+   "job_like": 172,
+   "kept": 6,
    "new": 0,
    "error": ""
   },
   {
    "employer": "Too Good To Go",
    "url": "https://jobs.ashbyhq.com/toogoodtogo",
-   "links": 68,
-   "job_like": 63,
+   "links": 60,
+   "job_like": 55,
    "kept": 1,
    "new": 0,
    "error": ""
@@ -190,8 +175,8 @@
   {
    "employer": "Pleo",
    "url": "https://jobs.ashbyhq.com/pleo",
-   "links": 29,
-   "job_like": 24,
+   "links": 25,
+   "job_like": 20,
    "kept": 2,
    "new": 0,
    "error": ""
@@ -217,8 +202,8 @@
   {
    "employer": "Wikimedia Foundation",
    "url": "https://job-boards.greenhouse.io/wikimedia",
-   "links": 16,
-   "job_like": 13,
+   "links": 18,
+   "job_like": 15,
    "kept": 6,
    "new": 0,
    "error": ""

@@ -1,9 +1,7 @@
-# Job Watch 2026-12-01
+# Job Watch 2026-12-02
 
-New ads: 2
+New ads: 0
 
-- **Trustpilot**: [Data Analyst - Trust](https://corporate.trustpilot.com/careers/job/8434138)
-- **Aarhus University**: [Deadline 18 Jan Aarhus C, Department of Economics and Business Economics Senioranalytiker til Center for Erhvervsøkonomisk Forskning og Analyse Expected start: 1 Mar 2027 Full-time position](https://international.au.dk/about/profile/vacant-positions/job/senioranalytiker-til-center-for-erhvervsoekonomisk-forskning-og-analyse-2)
 
 ## Check these by hand (the script can't read them)
 
