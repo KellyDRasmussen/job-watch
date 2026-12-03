@@ -1,5 +1,5 @@
 {
- "run_date": "2026-12-02",
+ "run_date": "2026-12-03",
  "first_run": false,
  "new": [],
  "check_manually": [
@@ -157,17 +157,17 @@
   {
    "employer": "Novo Nordisk",
    "url": "https://careers.novonordisk.com/search/?q=&locationsearch=Denmark",
-   "links": 239,
-   "job_like": 172,
-   "kept": 6,
+   "links": 233,
+   "job_like": 166,
+   "kept": 5,
    "new": 0,
    "error": ""
   },
   {
    "employer": "Too Good To Go",
    "url": "https://jobs.ashbyhq.com/toogoodtogo",
-   "links": 60,
-   "job_like": 55,
+   "links": 61,
+   "job_like": 56,
    "kept": 1,
    "new": 0,
    "error": ""
