@@ -1,7 +1,10 @@
-# Job Watch 2026-12-03
+# Job Watch 2026-12-04
 
-New ads: 0
+New ads: 3
 
+- **Trustpilot**: [Payroll Implementation Project Manager](https://corporate.trustpilot.com/careers/job/8401850)
+- **Rockwool Foundation**: [STILLINGSOPSLAG Økonom til arbejdsmarkedsområdet i ROCKWOOL Fondens Analyseenhed December 2026](https://rockwoolfonden.dk/stillingsopslag/oekonom-til-arbejdsmarkedsomraadet-i-rockwool-fondens-analyseenhed/)
+- **Novo Nordisk**: [Data Privacy Consultant](https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Data-Privacy-Consultant-Capi/1463096333/)
 
 ## Check these by hand (the script can't read them)
 

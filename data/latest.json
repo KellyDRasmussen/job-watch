@@ -1,7 +1,29 @@
 {
- "run_date": "2026-12-03",
+ "run_date": "2026-12-04",
  "first_run": false,
- "new": [],
+ "new": [
+  {
+   "employer": "Trustpilot",
+   "area": "aarhus",
+   "title": "Payroll Implementation Project Manager",
+   "url": "https://corporate.trustpilot.com/careers/job/8401850",
+   "context": "Payroll Implementation Project Manager Accounting & Tax Copenhagen"
+  },
+  {
+   "employer": "Rockwool Foundation",
+   "area": "copenhagen",
+   "title": "STILLINGSOPSLAG Økonom til arbejdsmarkedsområdet i ROCKWOOL Fondens Analyseenhed December 2026",
+   "url": "https://rockwoolfonden.dk/stillingsopslag/oekonom-til-arbejdsmarkedsomraadet-i-rockwool-fondens-analyseenhed/",
+   "context": "Ledige stillinger STILLINGSOPSLAG Økonom til arbejdsmarkedsområdet i ROCKWOOL Fondens Analyseenhed December 2026 Få ny viden direkte i din indbakke Vi sender løbende nyheder om vores forskning, initiativer og udgivelser. TILMELD"
+  },
+  {
+   "employer": "Novo Nordisk",
+   "area": "copenhagen",
+   "title": "Data Privacy Consultant",
+   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Data-Privacy-Consultant-Capi/1463096333/",
+   "context": "Data Privacy Consultant Bagsværd, Capital Region of Denmark, DK Legal, Compliance & Audit 3 Dec 2026"
+  }
+ ],
  "check_manually": [
   {
    "employer": "Kamstrup",
@@ -60,7 +82,7 @@
    "url": "https://careers.vestas.com/search/?q=&locationsearch=Denmark",
    "links": 177,
    "job_like": 30,
-   "kept": 4,
+   "kept": 3,
    "new": 0,
    "error": ""
   },
@@ -85,10 +107,10 @@
   {
    "employer": "Trustpilot",
    "url": "https://job-boards.greenhouse.io/trustpilot",
-   "links": 124,
-   "job_like": 43,
-   "kept": 1,
-   "new": 0,
+   "links": 126,
+   "job_like": 45,
+   "kept": 2,
+   "new": 1,
    "error": ""
   },
   {
@@ -105,17 +127,17 @@
    "url": "https://international.au.dk/about/profile/vacant-positions",
    "links": 353,
    "job_like": 60,
-   "kept": 4,
+   "kept": 3,
    "new": 0,
    "error": ""
   },
   {
    "employer": "Rockwool Foundation",
    "url": "https://rockwoolfonden.dk/ledige-stillinger/",
-   "links": 52,
-   "job_like": 0,
-   "kept": 0,
-   "new": 0,
+   "links": 53,
+   "job_like": 1,
+   "kept": 1,
+   "new": 1,
    "error": ""
   },
   {
@@ -148,8 +170,8 @@
   {
    "employer": "Orsted",
    "url": "https://orsted.com/en/careers/vacancies-list",
-   "links": 191,
-   "job_like": 30,
+   "links": 190,
+   "job_like": 33,
    "kept": 2,
    "new": 0,
    "error": ""
@@ -159,15 +181,15 @@
    "url": "https://careers.novonordisk.com/search/?q=&locationsearch=Denmark",
    "links": 233,
    "job_like": 166,
-   "kept": 5,
-   "new": 0,
+   "kept": 6,
+   "new": 1,
    "error": ""
   },
   {
    "employer": "Too Good To Go",
    "url": "https://jobs.ashbyhq.com/toogoodtogo",
-   "links": 61,
-   "job_like": 56,
+   "links": 63,
+   "job_like": 58,
    "kept": 1,
    "new": 0,
    "error": ""
