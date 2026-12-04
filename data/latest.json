@@ -91,7 +91,7 @@
    "url": "https://jobs.arla.com/search/?q=&locationsearch=Denmark",
    "links": 198,
    "job_like": 39,
-   "kept": 1,
+   "kept": 2,
    "new": 0,
    "error": ""
   },
@@ -110,7 +110,7 @@
    "links": 126,
    "job_like": 45,
    "kept": 2,
-   "new": 1,
+   "new": 0,
    "error": ""
   },
   {
@@ -137,7 +137,7 @@
    "links": 53,
    "job_like": 1,
    "kept": 1,
-   "new": 1,
+   "new": 0,
    "error": ""
   },
   {
@@ -182,7 +182,7 @@
    "links": 233,
    "job_like": 166,
    "kept": 6,
-   "new": 1,
+   "new": 0,
    "error": ""
   },
   {
@@ -233,11 +233,11 @@
   {
    "employer": "Doist",
    "url": "https://www.todoist.com/careers",
-   "links": 86,
-   "job_like": 1,
+   "links": 0,
+   "job_like": 0,
    "kept": 0,
    "new": 0,
-   "error": ""
+   "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://www.todoist.com/careers\", waiting until \"domcontentloaded\"\n"
   }
  ]
 }
