@@ -1,27 +1,27 @@
 {
- "run_date": "2026-12-04",
+ "run_date": "2026-12-07",
  "first_run": false,
  "new": [
   {
-   "employer": "Trustpilot",
-   "area": "aarhus",
-   "title": "Payroll Implementation Project Manager",
-   "url": "https://corporate.trustpilot.com/careers/job/8401850",
-   "context": "Payroll Implementation Project Manager Accounting & Tax Copenhagen"
-  },
-  {
-   "employer": "Rockwool Foundation",
+   "employer": "Novo Nordisk",
    "area": "copenhagen",
-   "title": "STILLINGSOPSLAG Økonom til arbejdsmarkedsområdet i ROCKWOOL Fondens Analyseenhed December 2026",
-   "url": "https://rockwoolfonden.dk/stillingsopslag/oekonom-til-arbejdsmarkedsomraadet-i-rockwool-fondens-analyseenhed/",
-   "context": "Ledige stillinger STILLINGSOPSLAG Økonom til arbejdsmarkedsområdet i ROCKWOOL Fondens Analyseenhed December 2026 Få ny viden direkte i din indbakke Vi sender løbende nyheder om vores forskning, initiativer og udgivelser. TILMELD"
+   "title": "Senior Project Manager, QMS Improvements & Strategy",
+   "url": "https://careers.novonordisk.com/job/Ballerup-Senior-Project-Manager%2C-QMS-Improvements-&-Strategy-Capi/1463318933/",
+   "context": "Senior Project Manager, QMS Improvements & Strategy Ballerup, Capital Region of Denmark, DK Project Management & Agile 4 Dec 2026"
   },
   {
    "employer": "Novo Nordisk",
    "area": "copenhagen",
-   "title": "Data Privacy Consultant",
-   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Data-Privacy-Consultant-Capi/1463096333/",
-   "context": "Data Privacy Consultant Bagsværd, Capital Region of Denmark, DK Legal, Compliance & Audit 3 Dec 2026"
+   "title": "Global BMS01 Business Analyst",
+   "url": "https://careers.novonordisk.com/job/H%C3%B8je-Taastrup-Global-BMS01-Business-Analyst-Capi/1461711733/",
+   "context": "Global BMS01 Business Analyst Høje-Taastrup, Capital Region of Denmark, DK Digital & IT 30 Nov 2026"
+  },
+  {
+   "employer": "Novo Nordisk",
+   "area": "copenhagen",
+   "title": "Training Coordinator / Editor",
+   "url": "https://careers.novonordisk.com/job/Kalundborg-Training-Coordinator-Editor-Regi/1462259833/",
+   "context": "Training Coordinator / Editor Kalundborg, Region Zealand, DK Business Support & Administration 1 Dec 2026"
   }
  ],
  "check_manually": [
@@ -82,7 +82,7 @@
    "url": "https://careers.vestas.com/search/?q=&locationsearch=Denmark",
    "links": 177,
    "job_like": 30,
-   "kept": 3,
+   "kept": 2,
    "new": 0,
    "error": ""
   },
@@ -107,8 +107,8 @@
   {
    "employer": "Trustpilot",
    "url": "https://job-boards.greenhouse.io/trustpilot",
-   "links": 126,
-   "job_like": 45,
+   "links": 129,
+   "job_like": 48,
    "kept": 2,
    "new": 0,
    "error": ""
@@ -116,7 +116,7 @@
   {
    "employer": "UNIwise",
    "url": "https://uniwise.dk/careers/",
-   "links": 38,
+   "links": 105,
    "job_like": 0,
    "kept": 0,
    "new": 0,
@@ -125,9 +125,9 @@
   {
    "employer": "Aarhus University",
    "url": "https://international.au.dk/about/profile/vacant-positions",
-   "links": 353,
-   "job_like": 60,
-   "kept": 3,
+   "links": 310,
+   "job_like": 56,
+   "kept": 2,
    "new": 0,
    "error": ""
   },
@@ -161,44 +161,44 @@
   {
    "employer": "ActionAid Denmark (MS)",
    "url": "https://ms.recruiting.mindkey-app.com/da-DK/open-vacancies",
-   "links": 15,
-   "job_like": 8,
-   "kept": 6,
+   "links": 12,
+   "job_like": 5,
+   "kept": 3,
    "new": 0,
    "error": ""
   },
   {
    "employer": "Orsted",
    "url": "https://orsted.com/en/careers/vacancies-list",
-   "links": 190,
-   "job_like": 33,
-   "kept": 2,
+   "links": 187,
+   "job_like": 30,
+   "kept": 1,
    "new": 0,
    "error": ""
   },
   {
    "employer": "Novo Nordisk",
    "url": "https://careers.novonordisk.com/search/?q=&locationsearch=Denmark",
-   "links": 233,
-   "job_like": 166,
+   "links": 205,
+   "job_like": 138,
    "kept": 6,
-   "new": 0,
+   "new": 3,
    "error": ""
   },
   {
    "employer": "Too Good To Go",
    "url": "https://jobs.ashbyhq.com/toogoodtogo",
-   "links": 63,
-   "job_like": 58,
-   "kept": 1,
+   "links": 59,
+   "job_like": 54,
+   "kept": 0,
    "new": 0,
    "error": ""
   },
   {
    "employer": "Pleo",
    "url": "https://jobs.ashbyhq.com/pleo",
-   "links": 25,
-   "job_like": 20,
+   "links": 24,
+   "job_like": 19,
    "kept": 2,
    "new": 0,
    "error": ""

@@ -1,10 +1,10 @@
-# Job Watch 2026-12-04
+# Job Watch 2026-12-07
 
 New ads: 3
 
-- **Trustpilot**: [Payroll Implementation Project Manager](https://corporate.trustpilot.com/careers/job/8401850)
-- **Rockwool Foundation**: [STILLINGSOPSLAG Økonom til arbejdsmarkedsområdet i ROCKWOOL Fondens Analyseenhed December 2026](https://rockwoolfonden.dk/stillingsopslag/oekonom-til-arbejdsmarkedsomraadet-i-rockwool-fondens-analyseenhed/)
-- **Novo Nordisk**: [Data Privacy Consultant](https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Data-Privacy-Consultant-Capi/1463096333/)
+- **Novo Nordisk**: [Senior Project Manager, QMS Improvements & Strategy](https://careers.novonordisk.com/job/Ballerup-Senior-Project-Manager%2C-QMS-Improvements-&-Strategy-Capi/1463318933/)
+- **Novo Nordisk**: [Global BMS01 Business Analyst](https://careers.novonordisk.com/job/H%C3%B8je-Taastrup-Global-BMS01-Business-Analyst-Capi/1461711733/)
+- **Novo Nordisk**: [Training Coordinator / Editor](https://careers.novonordisk.com/job/Kalundborg-Training-Coordinator-Editor-Regi/1462259833/)
 
 ## Check these by hand (the script can't read them)
 
