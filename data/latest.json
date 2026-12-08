@@ -118,8 +118,8 @@
   {
    "employer": "Aarhus University",
    "url": "https://international.au.dk/about/profile/vacant-positions",
-   "links": 308,
-   "job_like": 54,
+   "links": 310,
+   "job_like": 56,
    "kept": 2,
    "new": 0,
    "error": ""
@@ -130,7 +130,7 @@
    "links": 55,
    "job_like": 3,
    "kept": 3,
-   "new": 2,
+   "new": 0,
    "error": ""
   },
   {
@@ -172,8 +172,8 @@
   {
    "employer": "Novo Nordisk",
    "url": "https://careers.novonordisk.com/search/?q=&locationsearch=Denmark",
-   "links": 199,
-   "job_like": 132,
+   "links": 203,
+   "job_like": 136,
    "kept": 4,
    "new": 0,
    "error": ""
@@ -181,8 +181,8 @@
   {
    "employer": "Too Good To Go",
    "url": "https://jobs.ashbyhq.com/toogoodtogo",
-   "links": 62,
-   "job_like": 57,
+   "links": 63,
+   "job_like": 58,
    "kept": 0,
    "new": 0,
    "error": ""
@@ -217,8 +217,8 @@
   {
    "employer": "Wikimedia Foundation",
    "url": "https://job-boards.greenhouse.io/wikimedia",
-   "links": 18,
-   "job_like": 15,
+   "links": 17,
+   "job_like": 14,
    "kept": 6,
    "new": 0,
    "error": ""
