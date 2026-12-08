@@ -1,7 +1,22 @@
 {
  "run_date": "2026-12-08",
  "first_run": false,
- "new": [],
+ "new": [
+  {
+   "employer": "Rockwool Foundation",
+   "area": "copenhagen",
+   "title": "STILLINGSOPSLAG Metode- og datastærk studerende med interesse for forskning i kriminalitet søges December 2026",
+   "url": "https://rockwoolfonden.dk/stillingsopslag/metode-og-datastaerk-studerende-med-interesse-for-forskning-i-kriminalitet-soeges/",
+   "context": "STILLINGSOPSLAG Metode- og datastærk studerende med interesse for forskning i kriminalitet søges December 2026"
+  },
+  {
+   "employer": "Rockwool Foundation",
+   "area": "copenhagen",
+   "title": "STILLINGSOPSLAG ROCKWOOL Fonden søger metodestærk kandidat med interesse for forskning i kriminalitet og straf December 2026",
+   "url": "https://rockwoolfonden.dk/stillingsopslag/rockwool-fonden-soeger-metodestaerk-kandidat-med-interesse-for-forskning-i-kriminalitet-og-straf/",
+   "context": "STILLINGSOPSLAG ROCKWOOL Fonden søger metodestærk kandidat med interesse for forskning i kriminalitet og straf December 2026"
+  }
+ ],
  "check_manually": [
   {
    "employer": "Kamstrup",
@@ -103,8 +118,8 @@
   {
    "employer": "Aarhus University",
    "url": "https://international.au.dk/about/profile/vacant-positions",
-   "links": 307,
-   "job_like": 53,
+   "links": 308,
+   "job_like": 54,
    "kept": 2,
    "new": 0,
    "error": ""
@@ -112,10 +127,10 @@
   {
    "employer": "Rockwool Foundation",
    "url": "https://rockwoolfonden.dk/ledige-stillinger/",
-   "links": 53,
-   "job_like": 1,
-   "kept": 1,
-   "new": 0,
+   "links": 55,
+   "job_like": 3,
+   "kept": 3,
+   "new": 2,
    "error": ""
   },
   {
@@ -148,8 +163,8 @@
   {
    "employer": "Orsted",
    "url": "https://orsted.com/en/careers/vacancies-list",
-   "links": 188,
-   "job_like": 31,
+   "links": 189,
+   "job_like": 32,
    "kept": 1,
    "new": 0,
    "error": ""
@@ -157,8 +172,8 @@
   {
    "employer": "Novo Nordisk",
    "url": "https://careers.novonordisk.com/search/?q=&locationsearch=Denmark",
-   "links": 197,
-   "job_like": 130,
+   "links": 199,
+   "job_like": 132,
    "kept": 4,
    "new": 0,
    "error": ""
@@ -166,8 +181,8 @@
   {
    "employer": "Too Good To Go",
    "url": "https://jobs.ashbyhq.com/toogoodtogo",
-   "links": 61,
-   "job_like": 56,
+   "links": 62,
+   "job_like": 57,
    "kept": 0,
    "new": 0,
    "error": ""
@@ -175,8 +190,8 @@
   {
    "employer": "Pleo",
    "url": "https://jobs.ashbyhq.com/pleo",
-   "links": 27,
-   "job_like": 22,
+   "links": 26,
+   "job_like": 21,
    "kept": 2,
    "new": 0,
    "error": ""

@@ -1,7 +1,9 @@
 # Job Watch 2026-12-08
 
-New ads: 0
+New ads: 2
 
+- **Rockwool Foundation**: [STILLINGSOPSLAG Metode- og datastærk studerende med interesse for forskning i kriminalitet søges December 2026](https://rockwoolfonden.dk/stillingsopslag/metode-og-datastaerk-studerende-med-interesse-for-forskning-i-kriminalitet-soeges/)
+- **Rockwool Foundation**: [STILLINGSOPSLAG ROCKWOOL Fonden søger metodestærk kandidat med interesse for forskning i kriminalitet og straf December 2026](https://rockwoolfonden.dk/stillingsopslag/rockwool-fonden-soeger-metodestaerk-kandidat-med-interesse-for-forskning-i-kriminalitet-og-straf/)
 
 ## Check these by hand (the script can't read them)
 
