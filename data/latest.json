@@ -1,29 +1,7 @@
 {
- "run_date": "2026-12-07",
+ "run_date": "2026-12-08",
  "first_run": false,
- "new": [
-  {
-   "employer": "Novo Nordisk",
-   "area": "copenhagen",
-   "title": "Senior Project Manager, QMS Improvements & Strategy",
-   "url": "https://careers.novonordisk.com/job/Ballerup-Senior-Project-Manager%2C-QMS-Improvements-&-Strategy-Capi/1463318933/",
-   "context": "Senior Project Manager, QMS Improvements & Strategy Ballerup, Capital Region of Denmark, DK Project Management & Agile 4 Dec 2026"
-  },
-  {
-   "employer": "Novo Nordisk",
-   "area": "copenhagen",
-   "title": "Global BMS01 Business Analyst",
-   "url": "https://careers.novonordisk.com/job/H%C3%B8je-Taastrup-Global-BMS01-Business-Analyst-Capi/1461711733/",
-   "context": "Global BMS01 Business Analyst Høje-Taastrup, Capital Region of Denmark, DK Digital & IT 30 Nov 2026"
-  },
-  {
-   "employer": "Novo Nordisk",
-   "area": "copenhagen",
-   "title": "Training Coordinator / Editor",
-   "url": "https://careers.novonordisk.com/job/Kalundborg-Training-Coordinator-Editor-Regi/1462259833/",
-   "context": "Training Coordinator / Editor Kalundborg, Region Zealand, DK Business Support & Administration 1 Dec 2026"
-  }
- ],
+ "new": [],
  "check_manually": [
   {
    "employer": "Kamstrup",
@@ -107,8 +85,8 @@
   {
    "employer": "Trustpilot",
    "url": "https://job-boards.greenhouse.io/trustpilot",
-   "links": 126,
-   "job_like": 45,
+   "links": 127,
+   "job_like": 46,
    "kept": 1,
    "new": 0,
    "error": ""
@@ -125,8 +103,8 @@
   {
    "employer": "Aarhus University",
    "url": "https://international.au.dk/about/profile/vacant-positions",
-   "links": 310,
-   "job_like": 56,
+   "links": 307,
+   "job_like": 53,
    "kept": 2,
    "new": 0,
    "error": ""
@@ -161,8 +139,8 @@
   {
    "employer": "ActionAid Denmark (MS)",
    "url": "https://ms.recruiting.mindkey-app.com/da-DK/open-vacancies",
-   "links": 12,
-   "job_like": 5,
+   "links": 11,
+   "job_like": 4,
    "kept": 3,
    "new": 0,
    "error": ""
@@ -179,17 +157,17 @@
   {
    "employer": "Novo Nordisk",
    "url": "https://careers.novonordisk.com/search/?q=&locationsearch=Denmark",
-   "links": 211,
-   "job_like": 144,
-   "kept": 6,
+   "links": 197,
+   "job_like": 130,
+   "kept": 4,
    "new": 0,
    "error": ""
   },
   {
    "employer": "Too Good To Go",
    "url": "https://jobs.ashbyhq.com/toogoodtogo",
-   "links": 59,
-   "job_like": 54,
+   "links": 61,
+   "job_like": 56,
    "kept": 0,
    "new": 0,
    "error": ""
@@ -206,8 +184,8 @@
   {
    "employer": "Siteimprove",
    "url": "https://careers.siteimprove.com/",
-   "links": 107,
-   "job_like": 12,
+   "links": 108,
+   "job_like": 13,
    "kept": 0,
    "new": 0,
    "error": ""
