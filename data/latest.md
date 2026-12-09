@@ -1,9 +1,9 @@
-# Job Watch 2026-12-08
+# Job Watch 2026-12-09
 
 New ads: 2
 
-- **Rockwool Foundation**: [STILLINGSOPSLAG Metode- og datastærk studerende med interesse for forskning i kriminalitet søges December 2026](https://rockwoolfonden.dk/stillingsopslag/metode-og-datastaerk-studerende-med-interesse-for-forskning-i-kriminalitet-soeges/)
-- **Rockwool Foundation**: [STILLINGSOPSLAG ROCKWOOL Fonden søger metodestærk kandidat med interesse for forskning i kriminalitet og straf December 2026](https://rockwoolfonden.dk/stillingsopslag/rockwool-fonden-soeger-metodestaerk-kandidat-med-interesse-for-forskning-i-kriminalitet-og-straf/)
+- **Novo Nordisk**: [Senior Project Manager, Secondary Packaging Design](https://careers.novonordisk.com/job/Hiller%C3%B8d-Senior-Project-Manager%2C-Secondary-Packaging-Design-Capi/1443265333/)
+- **Novo Nordisk**: [Project Manager - Corporate Brand Team](https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Project-Manager-Corporate-Brand-Team-Capi/1464547433/)
 
 ## Check these by hand (the script can't read them)
 

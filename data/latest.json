@@ -1,20 +1,20 @@
 {
- "run_date": "2026-12-08",
+ "run_date": "2026-12-09",
  "first_run": false,
  "new": [
   {
-   "employer": "Rockwool Foundation",
+   "employer": "Novo Nordisk",
    "area": "copenhagen",
-   "title": "STILLINGSOPSLAG Metode- og datastærk studerende med interesse for forskning i kriminalitet søges December 2026",
-   "url": "https://rockwoolfonden.dk/stillingsopslag/metode-og-datastaerk-studerende-med-interesse-for-forskning-i-kriminalitet-soeges/",
-   "context": "STILLINGSOPSLAG Metode- og datastærk studerende med interesse for forskning i kriminalitet søges December 2026"
+   "title": "Senior Project Manager, Secondary Packaging Design",
+   "url": "https://careers.novonordisk.com/job/Hiller%C3%B8d-Senior-Project-Manager%2C-Secondary-Packaging-Design-Capi/1443265333/",
+   "context": "Senior Project Manager, Secondary Packaging Design Hillerød, Capital Region of Denmark, DK Project Management & Agile 1 Oct 2026"
   },
   {
-   "employer": "Rockwool Foundation",
+   "employer": "Novo Nordisk",
    "area": "copenhagen",
-   "title": "STILLINGSOPSLAG ROCKWOOL Fonden søger metodestærk kandidat med interesse for forskning i kriminalitet og straf December 2026",
-   "url": "https://rockwoolfonden.dk/stillingsopslag/rockwool-fonden-soeger-metodestaerk-kandidat-med-interesse-for-forskning-i-kriminalitet-og-straf/",
-   "context": "STILLINGSOPSLAG ROCKWOOL Fonden søger metodestærk kandidat med interesse for forskning i kriminalitet og straf December 2026"
+   "title": "Project Manager - Corporate Brand Team",
+   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Project-Manager-Corporate-Brand-Team-Capi/1464547433/",
+   "context": "Project Manager - Corporate Brand Team Bagsværd, Capital Region of Denmark, DK Corporate Affairs 9 Dec 2026"
   }
  ],
  "check_manually": [
@@ -118,8 +118,8 @@
   {
    "employer": "Aarhus University",
    "url": "https://international.au.dk/about/profile/vacant-positions",
-   "links": 310,
-   "job_like": 56,
+   "links": 313,
+   "job_like": 59,
    "kept": 2,
    "new": 0,
    "error": ""
@@ -154,8 +154,8 @@
   {
    "employer": "ActionAid Denmark (MS)",
    "url": "https://ms.recruiting.mindkey-app.com/da-DK/open-vacancies",
-   "links": 11,
-   "job_like": 4,
+   "links": 12,
+   "job_like": 5,
    "kept": 3,
    "new": 0,
    "error": ""
@@ -163,7 +163,7 @@
   {
    "employer": "Orsted",
    "url": "https://orsted.com/en/careers/vacancies-list",
-   "links": 189,
+   "links": 175,
    "job_like": 32,
    "kept": 1,
    "new": 0,
@@ -172,17 +172,17 @@
   {
    "employer": "Novo Nordisk",
    "url": "https://careers.novonordisk.com/search/?q=&locationsearch=Denmark",
-   "links": 203,
-   "job_like": 136,
-   "kept": 4,
-   "new": 0,
+   "links": 225,
+   "job_like": 158,
+   "kept": 6,
+   "new": 2,
    "error": ""
   },
   {
    "employer": "Too Good To Go",
    "url": "https://jobs.ashbyhq.com/toogoodtogo",
-   "links": 63,
-   "job_like": 58,
+   "links": 59,
+   "job_like": 54,
    "kept": 0,
    "new": 0,
    "error": ""
@@ -217,8 +217,8 @@
   {
    "employer": "Wikimedia Foundation",
    "url": "https://job-boards.greenhouse.io/wikimedia",
-   "links": 17,
-   "job_like": 14,
+   "links": 16,
+   "job_like": 13,
    "kept": 6,
    "new": 0,
    "error": ""
