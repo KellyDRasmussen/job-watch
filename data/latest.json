@@ -1,7 +1,22 @@
 {
- "run_date": "2026-12-10",
+ "run_date": "2026-12-11",
  "first_run": false,
- "new": [],
+ "new": [
+  {
+   "employer": "Novo Nordisk",
+   "area": "copenhagen",
+   "title": "Team Coordinator (Maternity Cover)",
+   "url": "https://careers.novonordisk.com/job/S%C3%B8borg-Team-Coordinator-%28Maternity-Cover%29-Capi/1465587633/",
+   "context": "Team Coordinator (Maternity Cover) Søborg, Capital Region of Denmark, DK Business Support & Administration 11 Dec 2026"
+  },
+  {
+   "employer": "Wikimedia Foundation",
+   "area": "remote",
+   "title": "Trust & Safety Lead, Product and Community Practice New Remote",
+   "url": "https://job-boards.greenhouse.io/wikimedia/jobs/8473395",
+   "context": "Job Legal Fellow (Summer 2027) Remote Trust & Safety Lead, Product and Community Practice New Remote"
+  }
+ ],
  "check_manually": [
   {
    "employer": "Kamstrup",
@@ -85,9 +100,9 @@
   {
    "employer": "Trustpilot",
    "url": "https://job-boards.greenhouse.io/trustpilot",
-   "links": 127,
-   "job_like": 46,
-   "kept": 1,
+   "links": 134,
+   "job_like": 53,
+   "kept": 2,
    "new": 0,
    "error": ""
   },
@@ -103,8 +118,8 @@
   {
    "employer": "Aarhus University",
    "url": "https://international.au.dk/about/profile/vacant-positions",
-   "links": 316,
-   "job_like": 62,
+   "links": 314,
+   "job_like": 60,
    "kept": 2,
    "new": 0,
    "error": ""
@@ -157,17 +172,17 @@
   {
    "employer": "Novo Nordisk",
    "url": "https://careers.novonordisk.com/search/?q=&locationsearch=Denmark",
-   "links": 239,
-   "job_like": 172,
-   "kept": 7,
-   "new": 0,
+   "links": 249,
+   "job_like": 182,
+   "kept": 8,
+   "new": 1,
    "error": ""
   },
   {
    "employer": "Too Good To Go",
    "url": "https://jobs.ashbyhq.com/toogoodtogo",
-   "links": 61,
-   "job_like": 56,
+   "links": 57,
+   "job_like": 52,
    "kept": 0,
    "new": 0,
    "error": ""
@@ -177,7 +192,7 @@
    "url": "https://jobs.ashbyhq.com/pleo",
    "links": 28,
    "job_like": 23,
-   "kept": 2,
+   "kept": 1,
    "new": 0,
    "error": ""
   },
@@ -202,10 +217,10 @@
   {
    "employer": "Wikimedia Foundation",
    "url": "https://job-boards.greenhouse.io/wikimedia",
-   "links": 17,
-   "job_like": 14,
-   "kept": 6,
-   "new": 0,
+   "links": 19,
+   "job_like": 16,
+   "kept": 7,
+   "new": 1,
    "error": ""
   },
   {
