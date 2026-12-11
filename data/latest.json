@@ -172,17 +172,17 @@
   {
    "employer": "Novo Nordisk",
    "url": "https://careers.novonordisk.com/search/?q=&locationsearch=Denmark",
-   "links": 249,
-   "job_like": 182,
+   "links": 251,
+   "job_like": 184,
    "kept": 8,
-   "new": 1,
+   "new": 0,
    "error": ""
   },
   {
    "employer": "Too Good To Go",
    "url": "https://jobs.ashbyhq.com/toogoodtogo",
-   "links": 57,
-   "job_like": 52,
+   "links": 58,
+   "job_like": 53,
    "kept": 0,
    "new": 0,
    "error": ""
@@ -199,8 +199,8 @@
   {
    "employer": "Siteimprove",
    "url": "https://careers.siteimprove.com/",
-   "links": 108,
-   "job_like": 13,
+   "links": 107,
+   "job_like": 12,
    "kept": 0,
    "new": 0,
    "error": ""
@@ -220,7 +220,7 @@
    "links": 19,
    "job_like": 16,
    "kept": 7,
-   "new": 1,
+   "new": 0,
    "error": ""
   },
   {
