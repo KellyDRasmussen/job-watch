@@ -1,9 +1,8 @@
-# Job Watch 2026-12-11
+# Job Watch 2026-12-14
 
-New ads: 2
+New ads: 1
 
-- **Novo Nordisk**: [Team Coordinator (Maternity Cover)](https://careers.novonordisk.com/job/S%C3%B8borg-Team-Coordinator-%28Maternity-Cover%29-Capi/1465587633/)
-- **Wikimedia Foundation**: [Trust & Safety Lead, Product and Community Practice New Remote](https://job-boards.greenhouse.io/wikimedia/jobs/8473395)
+- **Novo Nordisk**: [Sr Project Manager](https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Sr-Project-Manager-Capi/1464139933/)
 
 ## Check these by hand (the script can't read them)
 
