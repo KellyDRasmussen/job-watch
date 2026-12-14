@@ -1,8 +1,11 @@
 # Job Watch 2026-12-14
 
-New ads: 1
+New ads: 4
 
 - **Novo Nordisk**: [Sr Project Manager](https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Sr-Project-Manager-Capi/1464139933/)
+- **Novo Nordisk**: [Training Coordinator](https://careers.novonordisk.com/job/M%C3%A5l%C3%B8v-Training-Coordinator-Capi/1464168633/)
+- **Novo Nordisk**: [IT Project Manager](https://careers.novonordisk.com/job/Ballerup-IT-Project-Manager-Capi/1465992233/)
+- **Novo Nordisk**: [Analytics Partner](https://careers.novonordisk.com/job/H%C3%B8je-Taastrup-Analytics-Partner-Capi/1464964233/)
 
 ## Check these by hand (the script can't read them)
 
