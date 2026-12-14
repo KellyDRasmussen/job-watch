@@ -114,8 +114,8 @@
   {
    "employer": "Trustpilot",
    "url": "https://job-boards.greenhouse.io/trustpilot",
-   "links": 135,
-   "job_like": 54,
+   "links": 137,
+   "job_like": 56,
    "kept": 2,
    "new": 0,
    "error": ""
@@ -189,7 +189,7 @@
    "links": 275,
    "job_like": 200,
    "kept": 11,
-   "new": 3,
+   "new": 0,
    "error": ""
   },
   {
@@ -240,11 +240,11 @@
   {
    "employer": "Doist",
    "url": "https://www.todoist.com/careers",
-   "links": 86,
-   "job_like": 1,
+   "links": 0,
+   "job_like": 0,
    "kept": 0,
    "new": 0,
-   "error": ""
+   "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://www.todoist.com/careers\", waiting until \"domcontentloaded\"\n"
   }
  ]
 }
