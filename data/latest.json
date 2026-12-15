@@ -1,34 +1,48 @@
 {
- "run_date": "2026-12-14",
+ "run_date": "2026-12-15",
  "first_run": false,
  "new": [
   {
    "employer": "Novo Nordisk",
    "area": "copenhagen",
-   "title": "Sr Project Manager",
-   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Sr-Project-Manager-Capi/1464139933/",
-   "context": "Sr Project Manager Bagsværd, Capital Region of Denmark, DK Project Management & Agile 8 Dec 2026"
+   "title": "Sustainability Project Manager",
+   "url": "https://careers.novonordisk.com/job/Gentofte-Sustainability-Project-Manager-Capi/1466153633/",
+   "context": "Sustainability Project Manager Gentofte, Capital Region of Denmark, DK Project Management & Agile 15 Dec 2026"
   },
   {
    "employer": "Novo Nordisk",
    "area": "copenhagen",
-   "title": "Training Coordinator",
-   "url": "https://careers.novonordisk.com/job/M%C3%A5l%C3%B8v-Training-Coordinator-Capi/1464168633/",
-   "context": "Training Coordinator Måløv, Capital Region of Denmark, DK Research 8 Dec 2026"
+   "title": "Senior IT Project Manager",
+   "url": "https://careers.novonordisk.com/job/Ballerup-Senior-IT-Project-Manager-Capi/1465992233/",
+   "context": "Senior IT Project Manager Ballerup, Capital Region of Denmark, DK Project Management & Agile 14 Dec 2026"
   },
   {
    "employer": "Novo Nordisk",
    "area": "copenhagen",
-   "title": "IT Project Manager",
-   "url": "https://careers.novonordisk.com/job/Ballerup-IT-Project-Manager-Capi/1465992233/",
-   "context": "IT Project Manager Ballerup, Capital Region of Denmark, DK Project Management & Agile 14 Dec 2026"
+   "title": "Chemical Project Manager",
+   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Chemical-Project-Manager-Capi/1466268333/",
+   "context": "Chemical Project Manager Bagsværd, Capital Region of Denmark, DK Corporate Affairs 15 Dec 2026"
   },
   {
-   "employer": "Novo Nordisk",
+   "employer": "Too Good To Go",
    "area": "copenhagen",
-   "title": "Analytics Partner",
-   "url": "https://careers.novonordisk.com/job/H%C3%B8je-Taastrup-Analytics-Partner-Capi/1464964233/",
-   "context": "Analytics Partner Høje-Taastrup, Capital Region of Denmark, DK Data & AI 10 Dec 2026"
+   "title": "Senior Product Analyst (Pricing) Product • London, UK • Full time • Hybrid",
+   "url": "https://jobs.ashbyhq.com/toogoodtogo/8a1bdce1-79b4-421c-9d42-37bef6b74eb4",
+   "context": "Senior Product Analyst (Pricing) Product • London, UK • Full time • Hybrid Staff Product Manager - Consumer (Parcels) Product • Copenhagen, Denmark • Full time • Hybrid"
+  },
+  {
+   "employer": "Pleo",
+   "area": "copenhagen",
+   "title": "Senior Fullstack Data Analyst (Commercial Analytics) Data • London; Copenhagen; Lisbon; Madrid • Full time • Hybrid",
+   "url": "https://jobs.ashbyhq.com/pleo/721a8d09-088b-4db7-b0eb-f8352ec70d58",
+   "context": "Senior Fullstack Data Analyst (Commercial Analytics) Data • London; Copenhagen; Lisbon; Madrid • Full time • Hybrid"
+  },
+  {
+   "employer": "Pleo",
+   "area": "copenhagen",
+   "title": "Senior Fullstack Data Analyst (Commercial Analytics) Data • United Kingdom; Denmark; Portugal; Spain • Full time • Remote",
+   "url": "https://jobs.ashbyhq.com/pleo/a69af0ee-ca77-49e9-950e-a50f186ddc13",
+   "context": "Senior Fullstack Data Analyst (Commercial Analytics) Data • United Kingdom; Denmark; Portugal; Spain • Full time • Remote"
   }
  ],
  "check_manually": [
@@ -114,8 +128,8 @@
   {
    "employer": "Trustpilot",
    "url": "https://job-boards.greenhouse.io/trustpilot",
-   "links": 137,
-   "job_like": 56,
+   "links": 132,
+   "job_like": 52,
    "kept": 2,
    "new": 0,
    "error": ""
@@ -132,8 +146,8 @@
   {
    "employer": "Aarhus University",
    "url": "https://international.au.dk/about/profile/vacant-positions",
-   "links": 318,
-   "job_like": 64,
+   "links": 314,
+   "job_like": 60,
    "kept": 2,
    "new": 0,
    "error": ""
@@ -188,26 +202,26 @@
    "url": "https://careers.novonordisk.com/search/?q=&locationsearch=Denmark",
    "links": 275,
    "job_like": 200,
-   "kept": 11,
-   "new": 0,
+   "kept": 12,
+   "new": 3,
    "error": ""
   },
   {
    "employer": "Too Good To Go",
    "url": "https://jobs.ashbyhq.com/toogoodtogo",
-   "links": 54,
-   "job_like": 49,
-   "kept": 0,
-   "new": 0,
+   "links": 57,
+   "job_like": 52,
+   "kept": 1,
+   "new": 1,
    "error": ""
   },
   {
    "employer": "Pleo",
    "url": "https://jobs.ashbyhq.com/pleo",
-   "links": 26,
-   "job_like": 21,
-   "kept": 1,
-   "new": 0,
+   "links": 29,
+   "job_like": 24,
+   "kept": 3,
+   "new": 2,
    "error": ""
   },
   {
@@ -231,20 +245,20 @@
   {
    "employer": "Wikimedia Foundation",
    "url": "https://job-boards.greenhouse.io/wikimedia",
-   "links": 19,
-   "job_like": 16,
-   "kept": 7,
+   "links": 18,
+   "job_like": 15,
+   "kept": 6,
    "new": 0,
    "error": ""
   },
   {
    "employer": "Doist",
    "url": "https://www.todoist.com/careers",
-   "links": 0,
-   "job_like": 0,
+   "links": 86,
+   "job_like": 1,
    "kept": 0,
    "new": 0,
-   "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://www.todoist.com/careers\", waiting until \"domcontentloaded\"\n"
+   "error": ""
   }
  ]
 }
