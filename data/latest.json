@@ -1,48 +1,20 @@
 {
- "run_date": "2026-12-15",
+ "run_date": "2026-12-16",
  "first_run": false,
  "new": [
   {
-   "employer": "Novo Nordisk",
+   "employer": "Orsted",
    "area": "copenhagen",
-   "title": "Sustainability Project Manager",
-   "url": "https://careers.novonordisk.com/job/Gentofte-Sustainability-Project-Manager-Capi/1466153633/",
-   "context": "Sustainability Project Manager Gentofte, Capital Region of Denmark, DK Project Management & Agile 15 Dec 2026"
+   "title": "Manager Group Tax Reporting",
+   "url": "https://orsted.com/en/careers/vacancies-list/2026/12/33039-manager-group-tax-reporting",
+   "context": "Manager Group Tax Reporting Finance and controlling Permanent Denmark Gentofte 17.01.2027 23:59 CET"
   },
   {
    "employer": "Novo Nordisk",
    "area": "copenhagen",
-   "title": "Senior IT Project Manager",
-   "url": "https://careers.novonordisk.com/job/Ballerup-Senior-IT-Project-Manager-Capi/1465992233/",
-   "context": "Senior IT Project Manager Ballerup, Capital Region of Denmark, DK Project Management & Agile 14 Dec 2026"
-  },
-  {
-   "employer": "Novo Nordisk",
-   "area": "copenhagen",
-   "title": "Chemical Project Manager",
-   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Chemical-Project-Manager-Capi/1466268333/",
-   "context": "Chemical Project Manager Bagsværd, Capital Region of Denmark, DK Corporate Affairs 15 Dec 2026"
-  },
-  {
-   "employer": "Too Good To Go",
-   "area": "copenhagen",
-   "title": "Senior Product Analyst (Pricing) Product • London, UK • Full time • Hybrid",
-   "url": "https://jobs.ashbyhq.com/toogoodtogo/8a1bdce1-79b4-421c-9d42-37bef6b74eb4",
-   "context": "Senior Product Analyst (Pricing) Product • London, UK • Full time • Hybrid Staff Product Manager - Consumer (Parcels) Product • Copenhagen, Denmark • Full time • Hybrid"
-  },
-  {
-   "employer": "Pleo",
-   "area": "copenhagen",
-   "title": "Senior Fullstack Data Analyst (Commercial Analytics) Data • London; Copenhagen; Lisbon; Madrid • Full time • Hybrid",
-   "url": "https://jobs.ashbyhq.com/pleo/721a8d09-088b-4db7-b0eb-f8352ec70d58",
-   "context": "Senior Fullstack Data Analyst (Commercial Analytics) Data • London; Copenhagen; Lisbon; Madrid • Full time • Hybrid"
-  },
-  {
-   "employer": "Pleo",
-   "area": "copenhagen",
-   "title": "Senior Fullstack Data Analyst (Commercial Analytics) Data • United Kingdom; Denmark; Portugal; Spain • Full time • Remote",
-   "url": "https://jobs.ashbyhq.com/pleo/a69af0ee-ca77-49e9-950e-a50f186ddc13",
-   "context": "Senior Fullstack Data Analyst (Commercial Analytics) Data • United Kingdom; Denmark; Portugal; Spain • Full time • Remote"
+   "title": "Data Science GMS Graduate",
+   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Data-Science-GMS-Graduate-Capi/1466391733/",
+   "context": "Data Science GMS Graduate Bagsværd, Capital Region of Denmark, DK Education 15 Dec 2026"
   }
  ],
  "check_manually": [
@@ -146,8 +118,8 @@
   {
    "employer": "Aarhus University",
    "url": "https://international.au.dk/about/profile/vacant-positions",
-   "links": 314,
-   "job_like": 60,
+   "links": 309,
+   "job_like": 55,
    "kept": 2,
    "new": 0,
    "error": ""
@@ -193,8 +165,8 @@
    "url": "https://orsted.com/en/careers/vacancies-list",
    "links": 170,
    "job_like": 27,
-   "kept": 0,
-   "new": 0,
+   "kept": 1,
+   "new": 1,
    "error": ""
   },
   {
@@ -202,8 +174,8 @@
    "url": "https://careers.novonordisk.com/search/?q=&locationsearch=Denmark",
    "links": 275,
    "job_like": 200,
-   "kept": 12,
-   "new": 0,
+   "kept": 13,
+   "new": 1,
    "error": ""
   },
   {

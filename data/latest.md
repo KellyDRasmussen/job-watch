@@ -1,13 +1,9 @@
-# Job Watch 2026-12-15
+# Job Watch 2026-12-16
 
-New ads: 6
+New ads: 2
 
-- **Novo Nordisk**: [Sustainability Project Manager](https://careers.novonordisk.com/job/Gentofte-Sustainability-Project-Manager-Capi/1466153633/)
-- **Novo Nordisk**: [Senior IT Project Manager](https://careers.novonordisk.com/job/Ballerup-Senior-IT-Project-Manager-Capi/1465992233/)
-- **Novo Nordisk**: [Chemical Project Manager](https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Chemical-Project-Manager-Capi/1466268333/)
-- **Too Good To Go**: [Senior Product Analyst (Pricing) Product • London, UK • Full time • Hybrid](https://jobs.ashbyhq.com/toogoodtogo/8a1bdce1-79b4-421c-9d42-37bef6b74eb4)
-- **Pleo**: [Senior Fullstack Data Analyst (Commercial Analytics) Data • London; Copenhagen; Lisbon; Madrid • Full time • Hybrid](https://jobs.ashbyhq.com/pleo/721a8d09-088b-4db7-b0eb-f8352ec70d58)
-- **Pleo**: [Senior Fullstack Data Analyst (Commercial Analytics) Data • United Kingdom; Denmark; Portugal; Spain • Full time • Remote](https://jobs.ashbyhq.com/pleo/a69af0ee-ca77-49e9-950e-a50f186ddc13)
+- **Orsted**: [Manager Group Tax Reporting](https://orsted.com/en/careers/vacancies-list/2026/12/33039-manager-group-tax-reporting)
+- **Novo Nordisk**: [Data Science GMS Graduate](https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Data-Science-GMS-Graduate-Capi/1466391733/)
 
 ## Check these by hand (the script can't read them)
 
