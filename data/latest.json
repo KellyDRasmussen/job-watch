@@ -15,6 +15,27 @@
    "title": "Data Science GMS Graduate",
    "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Data-Science-GMS-Graduate-Capi/1466391733/",
    "context": "Data Science GMS Graduate Bagsværd, Capital Region of Denmark, DK Education 15 Dec 2026"
+  },
+  {
+   "employer": "Orsted",
+   "area": "copenhagen",
+   "title": "Senior Manager Group Tax Reporting",
+   "url": "https://orsted.com/en/careers/vacancies-list/2026/12/33039-senior-manager-group-tax-reporting",
+   "context": "Senior Manager Group Tax Reporting Finance and controlling Permanent Denmark Gentofte 17.01.2027 23:59 CET"
+  },
+  {
+   "employer": "Novo Nordisk",
+   "area": "copenhagen",
+   "title": "Data Science R&D Graduate",
+   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Data-Science-R&D-Graduate-Capi/1466589133/",
+   "context": "Data Science R&D Graduate Bagsværd, Capital Region of Denmark, DK Education 16 Dec 2026"
+  },
+  {
+   "employer": "Novo Nordisk",
+   "area": "copenhagen",
+   "title": "Statistical Specialist, Biostatistics",
+   "url": "https://careers.novonordisk.com/job/S%C3%B8borg-Statistical-Specialist%2C-Biostatistics-Capi/1466760833/",
+   "context": "Statistical Specialist, Biostatistics Søborg, Capital Region of Denmark, DK Clinical Development 16 Dec 2026"
   }
  ],
  "check_manually": [
@@ -100,9 +121,9 @@
   {
    "employer": "Trustpilot",
    "url": "https://job-boards.greenhouse.io/trustpilot",
-   "links": 132,
-   "job_like": 52,
-   "kept": 2,
+   "links": 124,
+   "job_like": 44,
+   "kept": 1,
    "new": 0,
    "error": ""
   },
@@ -118,8 +139,8 @@
   {
    "employer": "Aarhus University",
    "url": "https://international.au.dk/about/profile/vacant-positions",
-   "links": 309,
-   "job_like": 55,
+   "links": 312,
+   "job_like": 58,
    "kept": 2,
    "new": 0,
    "error": ""
@@ -174,8 +195,8 @@
    "url": "https://careers.novonordisk.com/search/?q=&locationsearch=Denmark",
    "links": 275,
    "job_like": 200,
-   "kept": 13,
-   "new": 1,
+   "kept": 15,
+   "new": 2,
    "error": ""
   },
   {
