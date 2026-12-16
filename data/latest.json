@@ -36,6 +36,27 @@
    "title": "Statistical Specialist, Biostatistics",
    "url": "https://careers.novonordisk.com/job/S%C3%B8borg-Statistical-Specialist%2C-Biostatistics-Capi/1466760833/",
    "context": "Statistical Specialist, Biostatistics Søborg, Capital Region of Denmark, DK Clinical Development 16 Dec 2026"
+  },
+  {
+   "employer": "Aarhus University",
+   "area": "aarhus",
+   "title": "Deadline 4 Jan Aarhus C, Health Sciences, Administrative Centre - NEXUS secretariat NEXUS Research Academy is looking for a Programme Manager, Talent Development and Community Building Fixed term: 1 M",
+   "url": "https://international.au.dk/about/profile/vacant-positions/job/nexus-research-academy-is-looking-for-a-programme-manager-talent-development-and-community-building",
+   "context": "Deadline 4 Jan Aarhus C, Health Sciences, Administrative Centre - NEXUS secretariat NEXUS Research Academy is looking for a Programme Manager, Talent Development and Community Building Fixed term: 1 Mar 2027 - 31 Dec 2031 Full-time position"
+  },
+  {
+   "employer": "Aarhus University",
+   "area": "aarhus",
+   "title": "Deadline 4 Jan Aarhus C, Health Sciences, Administrative Centre - NEXUS secretariat NEXUS Research Academy is looking for an Office Assistant and Grant Coordinator Fixed term: 1 Mar 2027 - 31 Dec 2031",
+   "url": "https://international.au.dk/about/profile/vacant-positions/job/nexus-research-academy-is-looking-for-an-office-assistant-and-grant-coordinator",
+   "context": "Deadline 4 Jan Aarhus C, Health Sciences, Administrative Centre - NEXUS secretariat NEXUS Research Academy is looking for an Office Assistant and Grant Coordinator Fixed term: 1 Mar 2027 - 31 Dec 2031 Full-time position"
+  },
+  {
+   "employer": "Novo Nordisk",
+   "area": "copenhagen",
+   "title": "Sr. AI Search Insights & Automation Manager",
+   "url": "https://careers.novonordisk.com/job/%C3%98restad-Sr_-AI-Search-Insights-&-Automation-Manager-Capi/1466808833/",
+   "context": "Sr. AI Search Insights & Automation Manager Ørestad, Capital Region of Denmark, DK Commercial Marketing 16 Dec 2026"
   }
  ],
  "check_manually": [
@@ -139,10 +160,10 @@
   {
    "employer": "Aarhus University",
    "url": "https://international.au.dk/about/profile/vacant-positions",
-   "links": 312,
-   "job_like": 58,
-   "kept": 2,
-   "new": 0,
+   "links": 316,
+   "job_like": 62,
+   "kept": 4,
+   "new": 2,
    "error": ""
   },
   {
@@ -184,10 +205,10 @@
   {
    "employer": "Orsted",
    "url": "https://orsted.com/en/careers/vacancies-list",
-   "links": 170,
+   "links": 184,
    "job_like": 27,
    "kept": 1,
-   "new": 1,
+   "new": 0,
    "error": ""
   },
   {
@@ -196,7 +217,7 @@
    "links": 275,
    "job_like": 200,
    "kept": 15,
-   "new": 2,
+   "new": 1,
    "error": ""
   },
   {
