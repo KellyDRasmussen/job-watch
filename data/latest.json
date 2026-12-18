@@ -15,6 +15,27 @@
    "title": "Associate Content Manager - Social Media",
    "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Associate-Content-Manager-Social-Media-Capi/1467578133/",
    "context": "Associate Content Manager - Social Media Bagsværd, Capital Region of Denmark, DK Corporate Affairs 18 Dec 2026"
+  },
+  {
+   "employer": "Vestas",
+   "area": "aarhus",
+   "title": "Project Manager",
+   "url": "https://careers.vestas.com/job/Aarhus-N-Project-Manager-Regi-8200/1467597933",
+   "context": "Project Manager Aarhus N, Regi, DK Job FamilyProject Portfolio Management"
+  },
+  {
+   "employer": "Vestas",
+   "area": "aarhus",
+   "title": "Business, Commercial & Strategy, NCE - Vestas Graduate Programme",
+   "url": "https://careers.vestas.com/job/Aarhus-N-Business%2C-Commercial-&amp;-Strategy%2C-NCE-Vestas-Graduate-Programme-Regi-8200/1461651933",
+   "context": "Business, Commercial & Strategy, NCE - Vestas Graduate Programme Aarhus N, Regi, DK Job FamilyCommercial"
+  },
+  {
+   "employer": "Novo Nordisk",
+   "area": "copenhagen",
+   "title": "Associate Content Manager - Graphic Design",
+   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Associate-Content-Manager-Graphic-Design-Capi/1467581633/",
+   "context": "Associate Content Manager - Graphic Design Bagsværd, Capital Region of Denmark, DK Corporate Affairs 18 Dec 2026"
   }
  ],
  "check_manually": [
@@ -75,8 +96,8 @@
    "url": "https://careers.vestas.com/search/?q=&locationsearch=Denmark",
    "links": 177,
    "job_like": 30,
-   "kept": 0,
-   "new": 0,
+   "kept": 2,
+   "new": 2,
    "error": ""
   },
   {
@@ -174,15 +195,15 @@
    "url": "https://careers.novonordisk.com/search/?q=&locationsearch=Denmark",
    "links": 275,
    "job_like": 200,
-   "kept": 14,
+   "kept": 15,
    "new": 1,
    "error": ""
   },
   {
    "employer": "Too Good To Go",
    "url": "https://jobs.ashbyhq.com/toogoodtogo",
-   "links": 59,
-   "job_like": 54,
+   "links": 55,
+   "job_like": 50,
    "kept": 1,
    "new": 0,
    "error": ""
@@ -190,8 +211,8 @@
   {
    "employer": "Pleo",
    "url": "https://jobs.ashbyhq.com/pleo",
-   "links": 25,
-   "job_like": 20,
+   "links": 26,
+   "job_like": 21,
    "kept": 3,
    "new": 0,
    "error": ""
@@ -217,8 +238,8 @@
   {
    "employer": "Wikimedia Foundation",
    "url": "https://job-boards.greenhouse.io/wikimedia",
-   "links": 18,
-   "job_like": 15,
+   "links": 17,
+   "job_like": 14,
    "kept": 6,
    "new": 0,
    "error": ""
