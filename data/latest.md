@@ -1,8 +1,8 @@
-# Job Watch 2026-12-17
+# Job Watch 2026-12-18
 
 New ads: 1
 
-- **Orsted**: [Associate Lead / Senior Financial Analyst](https://orsted.com/en/careers/vacancies-list/2026/12/33055-associate-lead---senior-financial-analyst)
+- **ActionAid Denmark (MS)**: [Vært til Folkehaven](https://ms.recruiting.mindkey-app.com/da-DK/vacancy/16-12-2026)
 
 ## Check these by hand (the script can't read them)
 
@@ -16,3 +16,7 @@ New ads: 1
 - Our World in Data: https://ourworldindata.org/jobs
 - Ember: https://ember-energy.org/about-us/careers/
 - Automattic: https://automattic.com/work-with-us/
+
+## Pages that need attention
+
+- Trustpilot: No job links found: page may need a different URL or a link_regex (https://job-boards.greenhouse.io/trustpilot)

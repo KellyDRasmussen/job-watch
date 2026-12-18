@@ -1,13 +1,13 @@
 {
- "run_date": "2026-12-17",
+ "run_date": "2026-12-18",
  "first_run": false,
  "new": [
   {
-   "employer": "Orsted",
+   "employer": "ActionAid Denmark (MS)",
    "area": "copenhagen",
-   "title": "Associate Lead / Senior Financial Analyst",
-   "url": "https://orsted.com/en/careers/vacancies-list/2026/12/33055-associate-lead---senior-financial-analyst",
-   "context": "Associate Lead / Senior Financial Analyst Finance and controlling Permanent Denmark Gentofte 11.01.2027 23:59 CET"
+   "title": "Vært til Folkehaven",
+   "url": "https://ms.recruiting.mindkey-app.com/da-DK/vacancy/16-12-2026",
+   "context": "Vært til Folkehaven Kan du få mennesker til at føle sig velkomne og holde styr på alt det, der får et arrangement til at fungere? 15. januar 2027"
   }
  ],
  "check_manually": [
@@ -75,7 +75,7 @@
   {
    "employer": "Arla Foods",
    "url": "https://jobs.arla.com/search/?q=&locationsearch=Denmark",
-   "links": 198,
+   "links": 183,
    "job_like": 39,
    "kept": 1,
    "new": 0,
@@ -93,11 +93,11 @@
   {
    "employer": "Trustpilot",
    "url": "https://job-boards.greenhouse.io/trustpilot",
-   "links": 121,
-   "job_like": 41,
-   "kept": 1,
+   "links": 80,
+   "job_like": 0,
+   "kept": 0,
    "new": 0,
-   "error": ""
+   "error": "No job links found: page may need a different URL or a link_regex"
   },
   {
    "employer": "UNIwise",
@@ -111,8 +111,8 @@
   {
    "employer": "Aarhus University",
    "url": "https://international.au.dk/about/profile/vacant-positions",
-   "links": 313,
-   "job_like": 59,
+   "links": 320,
+   "job_like": 66,
    "kept": 4,
    "new": 0,
    "error": ""
@@ -147,17 +147,17 @@
   {
    "employer": "ActionAid Denmark (MS)",
    "url": "https://ms.recruiting.mindkey-app.com/da-DK/open-vacancies",
-   "links": 14,
-   "job_like": 7,
-   "kept": 5,
-   "new": 0,
+   "links": 15,
+   "job_like": 8,
+   "kept": 6,
+   "new": 1,
    "error": ""
   },
   {
    "employer": "Orsted",
    "url": "https://orsted.com/en/careers/vacancies-list",
-   "links": 186,
-   "job_like": 29,
+   "links": 188,
+   "job_like": 31,
    "kept": 2,
    "new": 0,
    "error": ""
@@ -167,15 +167,15 @@
    "url": "https://careers.novonordisk.com/search/?q=&locationsearch=Denmark",
    "links": 275,
    "job_like": 200,
-   "kept": 14,
+   "kept": 13,
    "new": 0,
    "error": ""
   },
   {
    "employer": "Too Good To Go",
    "url": "https://jobs.ashbyhq.com/toogoodtogo",
-   "links": 58,
-   "job_like": 53,
+   "links": 59,
+   "job_like": 54,
    "kept": 1,
    "new": 0,
    "error": ""
