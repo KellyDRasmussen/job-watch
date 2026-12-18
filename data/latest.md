@@ -1,8 +1,9 @@
 # Job Watch 2026-12-18
 
-New ads: 1
+New ads: 2
 
 - **ActionAid Denmark (MS)**: [Vært til Folkehaven](https://ms.recruiting.mindkey-app.com/da-DK/vacancy/16-12-2026)
+- **Novo Nordisk**: [Associate Content Manager - Social Media](https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Associate-Content-Manager-Social-Media-Capi/1467578133/)
 
 ## Check these by hand (the script can't read them)
 

@@ -8,6 +8,13 @@
    "title": "Vært til Folkehaven",
    "url": "https://ms.recruiting.mindkey-app.com/da-DK/vacancy/16-12-2026",
    "context": "Vært til Folkehaven Kan du få mennesker til at føle sig velkomne og holde styr på alt det, der får et arrangement til at fungere? 15. januar 2027"
+  },
+  {
+   "employer": "Novo Nordisk",
+   "area": "copenhagen",
+   "title": "Associate Content Manager - Social Media",
+   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Associate-Content-Manager-Social-Media-Capi/1467578133/",
+   "context": "Associate Content Manager - Social Media Bagsværd, Capital Region of Denmark, DK Corporate Affairs 18 Dec 2026"
   }
  ],
  "check_manually": [
@@ -111,8 +118,8 @@
   {
    "employer": "Aarhus University",
    "url": "https://international.au.dk/about/profile/vacant-positions",
-   "links": 320,
-   "job_like": 66,
+   "links": 322,
+   "job_like": 68,
    "kept": 4,
    "new": 0,
    "error": ""
@@ -150,14 +157,14 @@
    "links": 15,
    "job_like": 8,
    "kept": 6,
-   "new": 1,
+   "new": 0,
    "error": ""
   },
   {
    "employer": "Orsted",
    "url": "https://orsted.com/en/careers/vacancies-list",
-   "links": 188,
-   "job_like": 31,
+   "links": 187,
+   "job_like": 30,
    "kept": 2,
    "new": 0,
    "error": ""
@@ -167,8 +174,8 @@
    "url": "https://careers.novonordisk.com/search/?q=&locationsearch=Denmark",
    "links": 275,
    "job_like": 200,
-   "kept": 13,
-   "new": 0,
+   "kept": 14,
+   "new": 1,
    "error": ""
   },
   {
@@ -183,8 +190,8 @@
   {
    "employer": "Pleo",
    "url": "https://jobs.ashbyhq.com/pleo",
-   "links": 27,
-   "job_like": 22,
+   "links": 25,
+   "job_like": 20,
    "kept": 3,
    "new": 0,
    "error": ""
