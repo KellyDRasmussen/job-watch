@@ -1,41 +1,20 @@
 {
- "run_date": "2026-12-18",
+ "run_date": "2026-12-21",
  "first_run": false,
  "new": [
   {
-   "employer": "ActionAid Denmark (MS)",
+   "employer": "Novo Nordisk",
    "area": "copenhagen",
-   "title": "Vært til Folkehaven",
-   "url": "https://ms.recruiting.mindkey-app.com/da-DK/vacancy/16-12-2026",
-   "context": "Vært til Folkehaven Kan du få mennesker til at føle sig velkomne og holde styr på alt det, der får et arrangement til at fungere? 15. januar 2027"
+   "title": "Sustainability Insights Lead",
+   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Sustainability-Insights-Lead-Capi/1467717233/",
+   "context": "Sustainability Insights Lead Bagsværd, Capital Region of Denmark, DK Corporate Affairs 18 Dec 2026"
   },
   {
    "employer": "Novo Nordisk",
    "area": "copenhagen",
-   "title": "Associate Content Manager - Social Media",
-   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Associate-Content-Manager-Social-Media-Capi/1467578133/",
-   "context": "Associate Content Manager - Social Media Bagsværd, Capital Region of Denmark, DK Corporate Affairs 18 Dec 2026"
-  },
-  {
-   "employer": "Vestas",
-   "area": "aarhus",
-   "title": "Project Manager",
-   "url": "https://careers.vestas.com/job/Aarhus-N-Project-Manager-Regi-8200/1467597933",
-   "context": "Project Manager Aarhus N, Regi, DK Job FamilyProject Portfolio Management"
-  },
-  {
-   "employer": "Vestas",
-   "area": "aarhus",
-   "title": "Business, Commercial & Strategy, NCE - Vestas Graduate Programme",
-   "url": "https://careers.vestas.com/job/Aarhus-N-Business%2C-Commercial-&amp;-Strategy%2C-NCE-Vestas-Graduate-Programme-Regi-8200/1461651933",
-   "context": "Business, Commercial & Strategy, NCE - Vestas Graduate Programme Aarhus N, Regi, DK Job FamilyCommercial"
-  },
-  {
-   "employer": "Novo Nordisk",
-   "area": "copenhagen",
-   "title": "Associate Content Manager - Graphic Design",
-   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Associate-Content-Manager-Graphic-Design-Capi/1467581633/",
-   "context": "Associate Content Manager - Graphic Design Bagsværd, Capital Region of Denmark, DK Corporate Affairs 18 Dec 2026"
+   "title": "Project Manager, Facility & Technical Projects",
+   "url": "https://careers.novonordisk.com/job/Hiller%C3%B8d-Project-Manager%2C-Facility-&-Technical-Projects-Capi/1466254433/",
+   "context": "Project Manager, Facility & Technical Projects Hillerød, Capital Region of Denmark, DK Project Management & Agile 15 Dec 2026"
   }
  ],
  "check_manually": [
@@ -96,8 +75,8 @@
    "url": "https://careers.vestas.com/search/?q=&locationsearch=Denmark",
    "links": 177,
    "job_like": 30,
-   "kept": 2,
-   "new": 2,
+   "kept": 0,
+   "new": 0,
    "error": ""
   },
   {
@@ -105,7 +84,7 @@
    "url": "https://jobs.arla.com/search/?q=&locationsearch=Denmark",
    "links": 183,
    "job_like": 39,
-   "kept": 1,
+   "kept": 0,
    "new": 0,
    "error": ""
   },
@@ -121,16 +100,16 @@
   {
    "employer": "Trustpilot",
    "url": "https://job-boards.greenhouse.io/trustpilot",
-   "links": 80,
-   "job_like": 0,
-   "kept": 0,
+   "links": 121,
+   "job_like": 41,
+   "kept": 1,
    "new": 0,
-   "error": "No job links found: page may need a different URL or a link_regex"
+   "error": ""
   },
   {
    "employer": "UNIwise",
    "url": "https://uniwise.dk/careers/",
-   "links": 105,
+   "links": 104,
    "job_like": 0,
    "kept": 0,
    "new": 0,
@@ -139,8 +118,8 @@
   {
    "employer": "Aarhus University",
    "url": "https://international.au.dk/about/profile/vacant-positions",
-   "links": 322,
-   "job_like": 68,
+   "links": 321,
+   "job_like": 67,
    "kept": 4,
    "new": 0,
    "error": ""
@@ -184,8 +163,8 @@
   {
    "employer": "Orsted",
    "url": "https://orsted.com/en/careers/vacancies-list",
-   "links": 187,
-   "job_like": 30,
+   "links": 195,
+   "job_like": 29,
    "kept": 2,
    "new": 0,
    "error": ""
@@ -195,15 +174,15 @@
    "url": "https://careers.novonordisk.com/search/?q=&locationsearch=Denmark",
    "links": 275,
    "job_like": 200,
-   "kept": 15,
-   "new": 1,
+   "kept": 13,
+   "new": 2,
    "error": ""
   },
   {
    "employer": "Too Good To Go",
    "url": "https://jobs.ashbyhq.com/toogoodtogo",
-   "links": 55,
-   "job_like": 50,
+   "links": 57,
+   "job_like": 52,
    "kept": 1,
    "new": 0,
    "error": ""
@@ -211,8 +190,8 @@
   {
    "employer": "Pleo",
    "url": "https://jobs.ashbyhq.com/pleo",
-   "links": 26,
-   "job_like": 21,
+   "links": 27,
+   "job_like": 22,
    "kept": 3,
    "new": 0,
    "error": ""
@@ -240,7 +219,7 @@
    "url": "https://job-boards.greenhouse.io/wikimedia",
    "links": 17,
    "job_like": 14,
-   "kept": 6,
+   "kept": 5,
    "new": 0,
    "error": ""
   },

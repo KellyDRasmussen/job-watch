@@ -1,12 +1,9 @@
-# Job Watch 2026-12-18
+# Job Watch 2026-12-21
 
-New ads: 5
+New ads: 2
 
-- **ActionAid Denmark (MS)**: [Vært til Folkehaven](https://ms.recruiting.mindkey-app.com/da-DK/vacancy/16-12-2026)
-- **Novo Nordisk**: [Associate Content Manager - Social Media](https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Associate-Content-Manager-Social-Media-Capi/1467578133/)
-- **Vestas**: [Project Manager](https://careers.vestas.com/job/Aarhus-N-Project-Manager-Regi-8200/1467597933)
-- **Vestas**: [Business, Commercial & Strategy, NCE - Vestas Graduate Programme](https://careers.vestas.com/job/Aarhus-N-Business%2C-Commercial-&amp;-Strategy%2C-NCE-Vestas-Graduate-Programme-Regi-8200/1461651933)
-- **Novo Nordisk**: [Associate Content Manager - Graphic Design](https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Associate-Content-Manager-Graphic-Design-Capi/1467581633/)
+- **Novo Nordisk**: [Sustainability Insights Lead](https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Sustainability-Insights-Lead-Capi/1467717233/)
+- **Novo Nordisk**: [Project Manager, Facility & Technical Projects](https://careers.novonordisk.com/job/Hiller%C3%B8d-Project-Manager%2C-Facility-&-Technical-Projects-Capi/1466254433/)
 
 ## Check these by hand (the script can't read them)
 
@@ -20,7 +17,3 @@ New ads: 5
 - Our World in Data: https://ourworldindata.org/jobs
 - Ember: https://ember-energy.org/about-us/careers/
 - Automattic: https://automattic.com/work-with-us/
-
-## Pages that need attention
-
-- Trustpilot: No job links found: page may need a different URL or a link_regex (https://job-boards.greenhouse.io/trustpilot)
