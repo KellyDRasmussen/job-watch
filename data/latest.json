@@ -84,7 +84,7 @@
    "url": "https://jobs.arla.com/search/?q=&locationsearch=Denmark",
    "links": 183,
    "job_like": 39,
-   "kept": 0,
+   "kept": 1,
    "new": 0,
    "error": ""
   },
@@ -118,8 +118,8 @@
   {
    "employer": "Aarhus University",
    "url": "https://international.au.dk/about/profile/vacant-positions",
-   "links": 321,
-   "job_like": 67,
+   "links": 322,
+   "job_like": 68,
    "kept": 4,
    "new": 0,
    "error": ""
@@ -174,8 +174,8 @@
    "url": "https://careers.novonordisk.com/search/?q=&locationsearch=Denmark",
    "links": 275,
    "job_like": 200,
-   "kept": 13,
-   "new": 2,
+   "kept": 12,
+   "new": 0,
    "error": ""
   },
   {
