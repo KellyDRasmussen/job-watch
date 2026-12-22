@@ -36,6 +36,13 @@
    "title": "Deadline 10 Jan Aarhus C, The Novo Nordisk Foundation CO2 Research Center Technical Innovation Project Manager at the Novo Nordisk Foundation CO2 Research Center (CORC) Expected start: 1 Mar 2027 Full",
    "url": "https://international.au.dk/about/profile/vacant-positions/job/technical-innovation-project-manager-at-the-novo-nordisk-foundation-co2-research-center-corc-1",
    "context": "Deadline 10 Jan Aarhus C, The Novo Nordisk Foundation CO2 Research Center Technical Innovation Project Manager at the Novo Nordisk Foundation CO2 Research Center (CORC) Expected start: 1 Mar 2027 Full-time position"
+  },
+  {
+   "employer": "Novo Nordisk",
+   "area": "copenhagen",
+   "title": "Project Manager - Operations",
+   "url": "https://careers.novonordisk.com/job/Lyngby-Project-Manager-Operations-Capi/1467367733/",
+   "context": "Project Manager - Operations Lyngby, Capital Region of Denmark, DK Project Management & Agile 17 Dec 2026"
   }
  ],
  "check_manually": [
@@ -105,7 +112,7 @@
    "url": "https://jobs.arla.com/search/?q=&locationsearch=Denmark",
    "links": 183,
    "job_like": 39,
-   "kept": 0,
+   "kept": 1,
    "new": 0,
    "error": ""
   },
@@ -139,10 +146,10 @@
   {
    "employer": "Aarhus University",
    "url": "https://international.au.dk/about/profile/vacant-positions",
-   "links": 324,
-   "job_like": 70,
+   "links": 325,
+   "job_like": 71,
    "kept": 6,
-   "new": 1,
+   "new": 0,
    "error": ""
   },
   {
@@ -195,8 +202,8 @@
    "url": "https://careers.novonordisk.com/search/?q=&locationsearch=Denmark",
    "links": 275,
    "job_like": 200,
-   "kept": 14,
-   "new": 0,
+   "kept": 15,
+   "new": 1,
    "error": ""
   },
   {
