@@ -1,9 +1,11 @@
-# Job Watch 2026-12-21
+# Job Watch 2026-12-22
 
-New ads: 2
+New ads: 4
 
-- **Novo Nordisk**: [Sustainability Insights Lead](https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Sustainability-Insights-Lead-Capi/1467717233/)
-- **Novo Nordisk**: [Project Manager, Facility & Technical Projects](https://careers.novonordisk.com/job/Hiller%C3%B8d-Project-Manager%2C-Facility-&-Technical-Projects-Capi/1466254433/)
+- **Aarhus University**: [Deadline 10 Jan Aarhus C, The Novo Nordisk Foundation CO2 Research Center Technical Innovation Project Manager at the Novo Nordisk Foundation CO2 Research Center (CORC) Expected start: 1 Mar 2027 Full](https://international.au.dk/about/profile/vacant-positions/job/technical-innovation-project-manager-at-the-novo-nordisk-foundation-co2-research-center-corc)
+- **Novo Nordisk**: [Manufacturing Project Manager](https://careers.novonordisk.com/job/Lyngby-Manufacturing-Project-Manager-Capi/1466715233/)
+- **Novo Nordisk**: [Senior Project Manager - Operations](https://careers.novonordisk.com/job/Lyngby-Senior-Project-Manager-Operations-Capi/1467364233/)
+- **Novo Nordisk**: [Associate Project Manager - Operations](https://careers.novonordisk.com/job/Lyngby-Associate-Project-Manager-Operations-Capi/1467360933/)
 
 ## Check these by hand (the script can't read them)
 

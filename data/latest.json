@@ -1,20 +1,34 @@
 {
- "run_date": "2026-12-21",
+ "run_date": "2026-12-22",
  "first_run": false,
  "new": [
   {
-   "employer": "Novo Nordisk",
-   "area": "copenhagen",
-   "title": "Sustainability Insights Lead",
-   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Sustainability-Insights-Lead-Capi/1467717233/",
-   "context": "Sustainability Insights Lead Bagsværd, Capital Region of Denmark, DK Corporate Affairs 18 Dec 2026"
+   "employer": "Aarhus University",
+   "area": "aarhus",
+   "title": "Deadline 10 Jan Aarhus C, The Novo Nordisk Foundation CO2 Research Center Technical Innovation Project Manager at the Novo Nordisk Foundation CO2 Research Center (CORC) Expected start: 1 Mar 2027 Full",
+   "url": "https://international.au.dk/about/profile/vacant-positions/job/technical-innovation-project-manager-at-the-novo-nordisk-foundation-co2-research-center-corc",
+   "context": "Deadline 10 Jan Aarhus C, The Novo Nordisk Foundation CO2 Research Center Technical Innovation Project Manager at the Novo Nordisk Foundation CO2 Research Center (CORC) Expected start: 1 Mar 2027 Full-time position"
   },
   {
    "employer": "Novo Nordisk",
    "area": "copenhagen",
-   "title": "Project Manager, Facility & Technical Projects",
-   "url": "https://careers.novonordisk.com/job/Hiller%C3%B8d-Project-Manager%2C-Facility-&-Technical-Projects-Capi/1466254433/",
-   "context": "Project Manager, Facility & Technical Projects Hillerød, Capital Region of Denmark, DK Project Management & Agile 15 Dec 2026"
+   "title": "Manufacturing Project Manager",
+   "url": "https://careers.novonordisk.com/job/Lyngby-Manufacturing-Project-Manager-Capi/1466715233/",
+   "context": "Manufacturing Project Manager Lyngby, Capital Region of Denmark, DK Project Management & Agile 16 Dec 2026"
+  },
+  {
+   "employer": "Novo Nordisk",
+   "area": "copenhagen",
+   "title": "Senior Project Manager - Operations",
+   "url": "https://careers.novonordisk.com/job/Lyngby-Senior-Project-Manager-Operations-Capi/1467364233/",
+   "context": "Senior Project Manager - Operations Lyngby, Capital Region of Denmark, DK Project Management & Agile 17 Dec 2026"
+  },
+  {
+   "employer": "Novo Nordisk",
+   "area": "copenhagen",
+   "title": "Associate Project Manager - Operations",
+   "url": "https://careers.novonordisk.com/job/Lyngby-Associate-Project-Manager-Operations-Capi/1467360933/",
+   "context": "Associate Project Manager - Operations Lyngby, Capital Region of Denmark, DK Project Management & Agile 17 Dec 2026"
   }
  ],
  "check_manually": [
@@ -100,8 +114,8 @@
   {
    "employer": "Trustpilot",
    "url": "https://job-boards.greenhouse.io/trustpilot",
-   "links": 121,
-   "job_like": 41,
+   "links": 120,
+   "job_like": 40,
    "kept": 1,
    "new": 0,
    "error": ""
@@ -118,10 +132,10 @@
   {
    "employer": "Aarhus University",
    "url": "https://international.au.dk/about/profile/vacant-positions",
-   "links": 322,
-   "job_like": 68,
-   "kept": 4,
-   "new": 0,
+   "links": 323,
+   "job_like": 69,
+   "kept": 5,
+   "new": 1,
    "error": ""
   },
   {
@@ -163,7 +177,7 @@
   {
    "employer": "Orsted",
    "url": "https://orsted.com/en/careers/vacancies-list",
-   "links": 196,
+   "links": 197,
    "job_like": 30,
    "kept": 2,
    "new": 0,
@@ -174,15 +188,15 @@
    "url": "https://careers.novonordisk.com/search/?q=&locationsearch=Denmark",
    "links": 275,
    "job_like": 200,
-   "kept": 12,
-   "new": 0,
+   "kept": 14,
+   "new": 3,
    "error": ""
   },
   {
    "employer": "Too Good To Go",
    "url": "https://jobs.ashbyhq.com/toogoodtogo",
-   "links": 57,
-   "job_like": 52,
+   "links": 58,
+   "job_like": 53,
    "kept": 1,
    "new": 0,
    "error": ""
@@ -217,8 +231,8 @@
   {
    "employer": "Wikimedia Foundation",
    "url": "https://job-boards.greenhouse.io/wikimedia",
-   "links": 17,
-   "job_like": 14,
+   "links": 18,
+   "job_like": 15,
    "kept": 5,
    "new": 0,
    "error": ""
