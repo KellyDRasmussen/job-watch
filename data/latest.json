@@ -77,7 +77,7 @@
    "url": "https://jobs.arla.com/search/?q=&locationsearch=Denmark",
    "links": 183,
    "job_like": 39,
-   "kept": 1,
+   "kept": 0,
    "new": 0,
    "error": ""
   },
@@ -174,17 +174,17 @@
   {
    "employer": "Too Good To Go",
    "url": "https://jobs.ashbyhq.com/toogoodtogo",
-   "links": 61,
-   "job_like": 56,
-   "kept": 1,
+   "links": 60,
+   "job_like": 55,
+   "kept": 0,
    "new": 0,
    "error": ""
   },
   {
    "employer": "Pleo",
    "url": "https://jobs.ashbyhq.com/pleo",
-   "links": 26,
-   "job_like": 21,
+   "links": 25,
+   "job_like": 20,
    "kept": 3,
    "new": 0,
    "error": ""
