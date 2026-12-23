@@ -1,13 +1,8 @@
-# Job Watch 2026-12-22
+# Job Watch 2026-12-23
 
-New ads: 6
+New ads: 1
 
-- **Aarhus University**: [Deadline 10 Jan Aarhus C, The Novo Nordisk Foundation CO2 Research Center Technical Innovation Project Manager at the Novo Nordisk Foundation CO2 Research Center (CORC) Expected start: 1 Mar 2027 Full](https://international.au.dk/about/profile/vacant-positions/job/technical-innovation-project-manager-at-the-novo-nordisk-foundation-co2-research-center-corc)
-- **Novo Nordisk**: [Manufacturing Project Manager](https://careers.novonordisk.com/job/Lyngby-Manufacturing-Project-Manager-Capi/1466715233/)
-- **Novo Nordisk**: [Senior Project Manager - Operations](https://careers.novonordisk.com/job/Lyngby-Senior-Project-Manager-Operations-Capi/1467364233/)
-- **Novo Nordisk**: [Associate Project Manager - Operations](https://careers.novonordisk.com/job/Lyngby-Associate-Project-Manager-Operations-Capi/1467360933/)
-- **Aarhus University**: [Deadline 10 Jan Aarhus C, The Novo Nordisk Foundation CO2 Research Center Technical Innovation Project Manager at the Novo Nordisk Foundation CO2 Research Center (CORC) Expected start: 1 Mar 2027 Full](https://international.au.dk/about/profile/vacant-positions/job/technical-innovation-project-manager-at-the-novo-nordisk-foundation-co2-research-center-corc-1)
-- **Novo Nordisk**: [Project Manager - Operations](https://careers.novonordisk.com/job/Lyngby-Project-Manager-Operations-Capi/1467367733/)
+- **Wikimedia Foundation**: [Program Manager, Affiliate Ecosystem Support (Contract)New Remote](https://job-boards.greenhouse.io/wikimedia/jobs/8501752)
 
 ## Check these by hand (the script can't read them)
 
@@ -21,3 +16,7 @@ New ads: 6
 - Our World in Data: https://ourworldindata.org/jobs
 - Ember: https://ember-energy.org/about-us/careers/
 - Automattic: https://automattic.com/work-with-us/
+
+## Pages that need attention
+
+- Doist: No job links found: page may need a different URL or a link_regex (https://www.todoist.com/careers)
