@@ -1,8 +1,9 @@
-# Job Watch 2026-12-23
+# Job Watch 2026-12-24
 
-New ads: 1
+New ads: 2
 
-- **Wikimedia Foundation**: [Program Manager, Affiliate Ecosystem Support (Contract)New Remote](https://job-boards.greenhouse.io/wikimedia/jobs/8501752)
+- **Novo Nordisk**: [Project Manager](https://careers.novonordisk.com/job/Hiller%C3%B8d-Project-Manager-Capi/1468112233/)
+- **Novo Nordisk**: [Sr Medical Writer](https://careers.novonordisk.com/job/S%C3%B8borg-Sr-Medical-Writer-Capi/1468940433/)
 
 ## Check these by hand (the script can't read them)
 

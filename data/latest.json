@@ -1,13 +1,20 @@
 {
- "run_date": "2026-12-23",
+ "run_date": "2026-12-24",
  "first_run": false,
  "new": [
   {
-   "employer": "Wikimedia Foundation",
-   "area": "remote",
-   "title": "Program Manager, Affiliate Ecosystem Support (Contract)New Remote",
-   "url": "https://job-boards.greenhouse.io/wikimedia/jobs/8501752",
-   "context": "Program Manager, Affiliate Ecosystem Support (Contract)New Remote"
+   "employer": "Novo Nordisk",
+   "area": "copenhagen",
+   "title": "Project Manager",
+   "url": "https://careers.novonordisk.com/job/Hiller%C3%B8d-Project-Manager-Capi/1468112233/",
+   "context": "Project Manager Hillerød, Capital Region of Denmark, DK Project Management & Agile 21 Dec 2026"
+  },
+  {
+   "employer": "Novo Nordisk",
+   "area": "copenhagen",
+   "title": "Sr Medical Writer",
+   "url": "https://careers.novonordisk.com/job/S%C3%B8borg-Sr-Medical-Writer-Capi/1468940433/",
+   "context": "Sr Medical Writer Søborg, Capital Region of Denmark, DK Clinical Development 23 Dec 2026"
   }
  ],
  "check_manually": [
@@ -77,7 +84,7 @@
    "url": "https://jobs.arla.com/search/?q=&locationsearch=Denmark",
    "links": 183,
    "job_like": 39,
-   "kept": 0,
+   "kept": 1,
    "new": 0,
    "error": ""
   },
@@ -168,14 +175,14 @@
    "links": 275,
    "job_like": 200,
    "kept": 12,
-   "new": 0,
+   "new": 2,
    "error": ""
   },
   {
    "employer": "Too Good To Go",
    "url": "https://jobs.ashbyhq.com/toogoodtogo",
-   "links": 60,
-   "job_like": 55,
+   "links": 62,
+   "job_like": 57,
    "kept": 0,
    "new": 0,
    "error": ""
