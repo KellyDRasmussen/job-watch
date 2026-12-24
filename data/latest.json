@@ -175,7 +175,7 @@
    "links": 275,
    "job_like": 200,
    "kept": 12,
-   "new": 2,
+   "new": 0,
    "error": ""
   },
   {
@@ -190,9 +190,9 @@
   {
    "employer": "Pleo",
    "url": "https://jobs.ashbyhq.com/pleo",
-   "links": 25,
-   "job_like": 20,
-   "kept": 3,
+   "links": 24,
+   "job_like": 19,
+   "kept": 2,
    "new": 0,
    "error": ""
   },
