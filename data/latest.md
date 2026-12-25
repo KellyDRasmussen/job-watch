@@ -1,9 +1,8 @@
-# Job Watch 2026-12-24
+# Job Watch 2026-12-25
 
-New ads: 2
+New ads: 1
 
-- **Novo Nordisk**: [Project Manager](https://careers.novonordisk.com/job/Hiller%C3%B8d-Project-Manager-Capi/1468112233/)
-- **Novo Nordisk**: [Sr Medical Writer](https://careers.novonordisk.com/job/S%C3%B8borg-Sr-Medical-Writer-Capi/1468940433/)
+- **Novo Nordisk**: [Training Coordinator](https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Training-Coordinator-Capi/1467279733/)
 
 ## Check these by hand (the script can't read them)
 

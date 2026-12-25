@@ -1,20 +1,13 @@
 {
- "run_date": "2026-12-24",
+ "run_date": "2026-12-25",
  "first_run": false,
  "new": [
   {
    "employer": "Novo Nordisk",
    "area": "copenhagen",
-   "title": "Project Manager",
-   "url": "https://careers.novonordisk.com/job/Hiller%C3%B8d-Project-Manager-Capi/1468112233/",
-   "context": "Project Manager Hillerød, Capital Region of Denmark, DK Project Management & Agile 21 Dec 2026"
-  },
-  {
-   "employer": "Novo Nordisk",
-   "area": "copenhagen",
-   "title": "Sr Medical Writer",
-   "url": "https://careers.novonordisk.com/job/S%C3%B8borg-Sr-Medical-Writer-Capi/1468940433/",
-   "context": "Sr Medical Writer Søborg, Capital Region of Denmark, DK Clinical Development 23 Dec 2026"
+   "title": "Training Coordinator",
+   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Training-Coordinator-Capi/1467279733/",
+   "context": "Training Coordinator Bagsværd, Capital Region of Denmark, DK Human Resource Management 17 Dec 2026"
   }
  ],
  "check_manually": [
@@ -84,7 +77,7 @@
    "url": "https://jobs.arla.com/search/?q=&locationsearch=Denmark",
    "links": 183,
    "job_like": 39,
-   "kept": 1,
+   "kept": 0,
    "new": 0,
    "error": ""
   },
@@ -172,10 +165,10 @@
   {
    "employer": "Novo Nordisk",
    "url": "https://careers.novonordisk.com/search/?q=&locationsearch=Denmark",
-   "links": 275,
+   "links": 277,
    "job_like": 200,
-   "kept": 12,
-   "new": 0,
+   "kept": 18,
+   "new": 1,
    "error": ""
   },
   {
