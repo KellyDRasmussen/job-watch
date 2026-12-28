@@ -1,15 +1,7 @@
 {
- "run_date": "2026-12-25",
+ "run_date": "2026-12-28",
  "first_run": false,
- "new": [
-  {
-   "employer": "Novo Nordisk",
-   "area": "copenhagen",
-   "title": "Training Coordinator",
-   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Training-Coordinator-Capi/1467279733/",
-   "context": "Training Coordinator Bagsværd, Capital Region of Denmark, DK Human Resource Management 17 Dec 2026"
-  }
- ],
+ "new": [],
  "check_manually": [
   {
    "employer": "Kamstrup",
@@ -111,8 +103,8 @@
   {
    "employer": "Aarhus University",
    "url": "https://international.au.dk/about/profile/vacant-positions",
-   "links": 325,
-   "job_like": 71,
+   "links": 324,
+   "job_like": 70,
    "kept": 6,
    "new": 0,
    "error": ""
@@ -156,8 +148,8 @@
   {
    "employer": "Orsted",
    "url": "https://orsted.com/en/careers/vacancies-list",
-   "links": 196,
-   "job_like": 29,
+   "links": 197,
+   "job_like": 30,
    "kept": 2,
    "new": 0,
    "error": ""
@@ -167,7 +159,7 @@
    "url": "https://careers.novonordisk.com/search/?q=&locationsearch=Denmark",
    "links": 277,
    "job_like": 200,
-   "kept": 18,
+   "kept": 12,
    "new": 0,
    "error": ""
   },

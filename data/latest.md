@@ -1,8 +1,7 @@
-# Job Watch 2026-12-25
+# Job Watch 2026-12-28
 
-New ads: 1
+New ads: 0
 
-- **Novo Nordisk**: [Training Coordinator](https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Training-Coordinator-Capi/1467279733/)
 
 ## Check these by hand (the script can't read them)
 
