@@ -77,7 +77,7 @@
    "url": "https://jobs.arla.com/search/?q=&locationsearch=Denmark",
    "links": 183,
    "job_like": 39,
-   "kept": 1,
+   "kept": 0,
    "new": 0,
    "error": ""
   },
@@ -167,7 +167,7 @@
    "url": "https://careers.novonordisk.com/search/?q=&locationsearch=Denmark",
    "links": 277,
    "job_like": 200,
-   "kept": 16,
+   "kept": 15,
    "new": 0,
    "error": ""
   },
@@ -219,7 +219,7 @@
   {
    "employer": "Doist",
    "url": "https://www.todoist.com/careers",
-   "links": 86,
+   "links": 85,
    "job_like": 0,
    "kept": 0,
    "new": 0,
