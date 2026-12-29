@@ -1,7 +1,8 @@
-# Job Watch 2026-12-28
+# Job Watch 2026-12-29
 
-New ads: 0
+New ads: 1
 
+- **ActionAid Denmark (MS)**: [Senior Partnerships Advisor](https://ms.recruiting.mindkey-app.com/da-DK/vacancy/07-12-2026)
 
 ## Check these by hand (the script can't read them)
 
