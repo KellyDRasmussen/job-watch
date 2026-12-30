@@ -1,7 +1,15 @@
 {
  "run_date": "2026-12-30",
  "first_run": false,
- "new": [],
+ "new": [
+  {
+   "employer": "Pleo",
+   "area": "copenhagen",
+   "title": "Senior Fullstack Data Analyst (Growth Intelligence) Data • United Kingdom; Denmark; Portugal; Spain • Full time • Remote",
+   "url": "https://jobs.ashbyhq.com/pleo/f487b354-51df-4e79-946f-ed598fd7d656",
+   "context": "Senior Fullstack Data Analyst (Growth Intelligence) Data • United Kingdom; Denmark; Portugal; Spain • Full time • Remote"
+  }
+ ],
  "check_manually": [
   {
    "employer": "Kamstrup",
@@ -69,7 +77,7 @@
    "url": "https://jobs.arla.com/search/?q=&locationsearch=Denmark",
    "links": 183,
    "job_like": 39,
-   "kept": 1,
+   "kept": 0,
    "new": 0,
    "error": ""
   },
@@ -148,8 +156,8 @@
   {
    "employer": "Orsted",
    "url": "https://orsted.com/en/careers/vacancies-list",
-   "links": 191,
-   "job_like": 33,
+   "links": 192,
+   "job_like": 34,
    "kept": 2,
    "new": 0,
    "error": ""
@@ -175,10 +183,10 @@
   {
    "employer": "Pleo",
    "url": "https://jobs.ashbyhq.com/pleo",
-   "links": 25,
-   "job_like": 20,
-   "kept": 2,
-   "new": 0,
+   "links": 26,
+   "job_like": 21,
+   "kept": 3,
+   "new": 1,
    "error": ""
   },
   {

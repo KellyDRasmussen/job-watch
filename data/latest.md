@@ -1,7 +1,8 @@
 # Job Watch 2026-12-30
 
-New ads: 0
+New ads: 1
 
+- **Pleo**: [Senior Fullstack Data Analyst (Growth Intelligence) Data • United Kingdom; Denmark; Portugal; Spain • Full time • Remote](https://jobs.ashbyhq.com/pleo/f487b354-51df-4e79-946f-ed598fd7d656)
 
 ## Check these by hand (the script can't read them)
 
