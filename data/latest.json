@@ -1,15 +1,7 @@
 {
- "run_date": "2026-12-29",
+ "run_date": "2026-12-30",
  "first_run": false,
- "new": [
-  {
-   "employer": "ActionAid Denmark (MS)",
-   "area": "copenhagen",
-   "title": "Senior Partnerships Advisor",
-   "url": "https://ms.recruiting.mindkey-app.com/da-DK/vacancy/07-12-2026",
-   "context": "Senior Partnerships Advisor Can you open doors in the corporate world and turn strong relationships into strategic partnerships? We are looking for an experienced and proactive Senior Partnerships Advisor to engage businesses in our work for human rights and global justice. You will develop attracti"
-  }
- ],
+ "new": [],
  "check_manually": [
   {
    "employer": "Kamstrup",
@@ -77,7 +69,7 @@
    "url": "https://jobs.arla.com/search/?q=&locationsearch=Denmark",
    "links": 183,
    "job_like": 39,
-   "kept": 0,
+   "kept": 1,
    "new": 0,
    "error": ""
   },
@@ -93,8 +85,8 @@
   {
    "employer": "Trustpilot",
    "url": "https://job-boards.greenhouse.io/trustpilot",
-   "links": 118,
-   "job_like": 38,
+   "links": 117,
+   "job_like": 37,
    "kept": 1,
    "new": 0,
    "error": ""
@@ -156,8 +148,8 @@
   {
    "employer": "Orsted",
    "url": "https://orsted.com/en/careers/vacancies-list",
-   "links": 189,
-   "job_like": 31,
+   "links": 191,
+   "job_like": 33,
    "kept": 2,
    "new": 0,
    "error": ""
@@ -167,7 +159,7 @@
    "url": "https://careers.novonordisk.com/search/?q=&locationsearch=Denmark",
    "links": 277,
    "job_like": 200,
-   "kept": 15,
+   "kept": 13,
    "new": 0,
    "error": ""
   },
