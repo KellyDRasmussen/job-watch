@@ -1,13 +1,13 @@
 {
- "run_date": "2026-12-30",
+ "run_date": "2026-12-31",
  "first_run": false,
  "new": [
   {
-   "employer": "Pleo",
+   "employer": "Too Good To Go",
    "area": "copenhagen",
-   "title": "Senior Fullstack Data Analyst (Growth Intelligence) Data • United Kingdom; Denmark; Portugal; Spain • Full time • Remote",
-   "url": "https://jobs.ashbyhq.com/pleo/f487b354-51df-4e79-946f-ed598fd7d656",
-   "context": "Senior Fullstack Data Analyst (Growth Intelligence) Data • United Kingdom; Denmark; Portugal; Spain • Full time • Remote"
+   "title": "Global Experimentation & Data Analytics Manager, CRM Marketing • Copenhagen, Denmark • Full time",
+   "url": "https://jobs.ashbyhq.com/toogoodtogo/0fb031b4-eef4-4930-bf63-8c93adfb1d39",
+   "context": "Global Experimentation & Data Analytics Manager, CRM Marketing • Copenhagen, Denmark • Full time"
   }
  ],
  "check_manually": [
@@ -111,8 +111,8 @@
   {
    "employer": "Aarhus University",
    "url": "https://international.au.dk/about/profile/vacant-positions",
-   "links": 324,
-   "job_like": 70,
+   "links": 323,
+   "job_like": 69,
    "kept": 6,
    "new": 0,
    "error": ""
@@ -120,9 +120,9 @@
   {
    "employer": "Rockwool Foundation",
    "url": "https://rockwoolfonden.dk/ledige-stillinger/",
-   "links": 55,
-   "job_like": 3,
-   "kept": 3,
+   "links": 53,
+   "job_like": 1,
+   "kept": 1,
    "new": 0,
    "error": ""
   },
@@ -156,8 +156,8 @@
   {
    "employer": "Orsted",
    "url": "https://orsted.com/en/careers/vacancies-list",
-   "links": 192,
-   "job_like": 34,
+   "links": 190,
+   "job_like": 33,
    "kept": 2,
    "new": 0,
    "error": ""
@@ -167,26 +167,26 @@
    "url": "https://careers.novonordisk.com/search/?q=&locationsearch=Denmark",
    "links": 277,
    "job_like": 200,
-   "kept": 13,
+   "kept": 16,
    "new": 0,
    "error": ""
   },
   {
    "employer": "Too Good To Go",
    "url": "https://jobs.ashbyhq.com/toogoodtogo",
-   "links": 61,
-   "job_like": 56,
-   "kept": 0,
-   "new": 0,
+   "links": 65,
+   "job_like": 60,
+   "kept": 1,
+   "new": 1,
    "error": ""
   },
   {
    "employer": "Pleo",
    "url": "https://jobs.ashbyhq.com/pleo",
-   "links": 26,
-   "job_like": 21,
+   "links": 25,
+   "job_like": 20,
    "kept": 3,
-   "new": 1,
+   "new": 0,
    "error": ""
   },
   {

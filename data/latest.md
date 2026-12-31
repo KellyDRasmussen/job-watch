@@ -1,8 +1,8 @@
-# Job Watch 2026-12-30
+# Job Watch 2026-12-31
 
 New ads: 1
 
-- **Pleo**: [Senior Fullstack Data Analyst (Growth Intelligence) Data • United Kingdom; Denmark; Portugal; Spain • Full time • Remote](https://jobs.ashbyhq.com/pleo/f487b354-51df-4e79-946f-ed598fd7d656)
+- **Too Good To Go**: [Global Experimentation & Data Analytics Manager, CRM Marketing • Copenhagen, Denmark • Full time](https://jobs.ashbyhq.com/toogoodtogo/0fb031b4-eef4-4930-bf63-8c93adfb1d39)
 
 ## Check these by hand (the script can't read them)
 
