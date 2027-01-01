@@ -18,4 +18,7 @@ New ads: 0
 
 ## Pages that need attention
 
+- Trustpilot: No job links found: page may need a different URL or a link_regex (https://job-boards.greenhouse.io/trustpilot)
+- Orsted: No job links found: page may need a different URL or a link_regex (https://orsted.com/en/careers/vacancies-list)
+- Wikimedia Foundation: No job links found: page may need a different URL or a link_regex (https://job-boards.greenhouse.io/wikimedia)
 - Doist: No job links found: page may need a different URL or a link_regex (https://www.todoist.com/careers)
