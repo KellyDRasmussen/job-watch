@@ -1,15 +1,7 @@
 {
- "run_date": "2026-12-31",
+ "run_date": "2027-01-01",
  "first_run": false,
- "new": [
-  {
-   "employer": "Too Good To Go",
-   "area": "copenhagen",
-   "title": "Global Experimentation & Data Analytics Manager, CRM Marketing • Copenhagen, Denmark • Full time",
-   "url": "https://jobs.ashbyhq.com/toogoodtogo/0fb031b4-eef4-4930-bf63-8c93adfb1d39",
-   "context": "Global Experimentation & Data Analytics Manager, CRM Marketing • Copenhagen, Denmark • Full time"
-  }
- ],
+ "new": [],
  "check_manually": [
   {
    "employer": "Kamstrup",
@@ -111,8 +103,8 @@
   {
    "employer": "Aarhus University",
    "url": "https://international.au.dk/about/profile/vacant-positions",
-   "links": 323,
-   "job_like": 69,
+   "links": 322,
+   "job_like": 68,
    "kept": 6,
    "new": 0,
    "error": ""
@@ -156,8 +148,8 @@
   {
    "employer": "Orsted",
    "url": "https://orsted.com/en/careers/vacancies-list",
-   "links": 190,
-   "job_like": 33,
+   "links": 186,
+   "job_like": 29,
    "kept": 2,
    "new": 0,
    "error": ""
@@ -167,7 +159,7 @@
    "url": "https://careers.novonordisk.com/search/?q=&locationsearch=Denmark",
    "links": 277,
    "job_like": 200,
-   "kept": 16,
+   "kept": 14,
    "new": 0,
    "error": ""
   },

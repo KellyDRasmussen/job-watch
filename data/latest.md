@@ -1,8 +1,7 @@
-# Job Watch 2026-12-31
+# Job Watch 2027-01-01
 
-New ads: 1
+New ads: 0
 
-- **Too Good To Go**: [Global Experimentation & Data Analytics Manager, CRM Marketing • Copenhagen, Denmark • Full time](https://jobs.ashbyhq.com/toogoodtogo/0fb031b4-eef4-4930-bf63-8c93adfb1d39)
 
 ## Check these by hand (the script can't read them)
 
